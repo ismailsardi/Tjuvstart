@@ -392,4 +392,20 @@ export const de: Record<StringKey, string> = {
   reminderStart2: 'Wenig, aber regelmäßig: So klappt es. Die Übung für heute ist bereit.',
   reminderLast:
     'Das ist vorerst die letzte Erinnerung. {name} ist da, wann immer du mit Norwegisch weitermachen willst.',
+  navStories: 'Geschichten',
+  stories: 'Geschichten',
+  storiesIntro:
+    'Kurze Geschichten für jedes Niveau, über den Alltag in Norwegen. Tippe auf ein Wort, um zu sehen, was es bedeutet.',
+  storyLength: '{words} Wörter · {minutes} Min.',
+  storyRead: 'Lesen',
+  storyTapHint: 'Tippe auf ein Wort, um zu sehen, was es bedeutet.',
+  storyQuestions: '{n} Fragen beantworten',
+  storyQuestionsIntro:
+    'Fertig gelesen? Ein paar Fragen prüfen, was du verstanden hast, und die neuen Wörter kommen zu deinen Wortkarten.',
+  storyAddWord: 'Zu meinen Wörtern',
+  storyWordAdded: 'In deinen Wortkarten',
+  storyCloseWord: 'Schließen',
+  allStories: 'Alle Geschichten',
+  storyNotFound: 'Geschichte nicht gefunden.',
+  storyListen: 'Geschichte anhören',
 };

@@ -1,0 +1,96 @@
+{
+  "$schema": "../../schema/story.schema.json",
+  "id": "story-helg-pa-hytta",
+  "level": "B1",
+  "title": "Helg på hytta",
+  "teaser": "Daniel blir invitert på hyttetur og forstår ikke helt hva poenget er.",
+  "review": "pending",
+  "paragraphs": [
+    "Da kollegaen Ingrid inviterte Daniel på hyttetur, sa han ja uten å tenke seg om. Han hadde bodd i Norge i et halvt år, og alle snakket om hytta som om det var et helt spesielt sted. Nå ville han endelig se hva det handlet om.",
+    "De kjørte i tre timer nordover fra Oslo. Til slutt parkerte de ved en grusvei og gikk det siste stykket med sekker på ryggen. Hytta lå alene ved et lite vann, med skog på alle kanter. Den var mindre enn Daniel hadde forestilt seg, og den var rød, selvfølgelig.",
+    "Inne var det verken strøm eller vann i springen. Vannet hentet de i bøtter fra en bekk, og toalettet var et lite hus bak hytta. Daniel lurte på om dette var en spøk. Han hadde trodd at en hytte var et slags feriehus med alt man trenger.",
+    "Den første kvelden kjedet han seg litt. Mobilen hadde nesten ikke dekning, og det var ingenting å gjøre. Ingrid fyrte i ovnen og leste en bok. Mannen hennes, Lars, spilte kort med barna. Daniel satt og så på flammene og visste ikke helt hva han skulle gjøre med seg selv.",
+    "Neste morgen våknet han tidlig av at fuglene sang. Lars hadde allerede laget kaffe. De tok med seg koppene ned til vannet og satt på en stein uten å si noe. Tåka lå over vannet, og alt var helt stille. Daniel kunne ikke huske sist han hadde hatt det så rolig.",
+    "Resten av helgen gikk de på tur, plukket blåbær og badet i det iskalde vannet. Om kvelden spilte Daniel kort med barna og tapte hver gang. Han tenkte ikke på jobben én eneste gang.",
+    "På vei hjem i bilen spurte Ingrid hva han syntes. Daniel tenkte seg om.",
+    "«Den første kvelden skjønte jeg det ikke», sa han. «Jeg trodde hytta handlet om hytta. Men egentlig handler den vel om å ikke gjøre noe.»",
+    "Ingrid smilte. «Nå begynner du å bli norsk.»"
+  ],
+  "questions": [
+    {
+      "id": "story-helg-pa-hytta-01",
+      "type": "multiple-choice",
+      "skill": "reading",
+      "level": "B1",
+      "descriptors": ["B1-R-01"],
+      "difficulty": 1150,
+      "prompt": "Hvorfor sa Daniel ja til hytteturen?",
+      "options": [
+        "Han ville forstå hvorfor hytta er så viktig for nordmenn",
+        "Han trengte en ferie",
+        "Han ville lære å fiske"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "story-helg-pa-hytta-02",
+      "type": "multiple-choice",
+      "skill": "reading",
+      "level": "B1",
+      "descriptors": ["B1-R-01"],
+      "difficulty": 1150,
+      "prompt": "Hva overrasket Daniel da han kom inn i hytta?",
+      "options": [
+        "Det var verken strøm eller vann i springen",
+        "Hytta var veldig stor",
+        "Det var mange andre gjester der"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "story-helg-pa-hytta-03",
+      "type": "multiple-choice",
+      "skill": "reading",
+      "level": "B1",
+      "descriptors": ["B1-R-02"],
+      "difficulty": 1200,
+      "prompt": "Hvordan hadde Daniel det den første kvelden?",
+      "options": [
+        "Han kjedet seg litt",
+        "Han var sliten og la seg tidlig",
+        "Han vant over barna i kort"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "story-helg-pa-hytta-04",
+      "type": "multiple-choice",
+      "skill": "reading",
+      "level": "B1",
+      "descriptors": ["B1-R-02"],
+      "difficulty": 1200,
+      "prompt": "Hva skjedde neste morgen?",
+      "options": [
+        "Han satt stille ved vannet og følte seg rolig",
+        "Han kjørte hjem",
+        "Han ringte til jobben"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "story-helg-pa-hytta-05",
+      "type": "multiple-choice",
+      "skill": "reading",
+      "level": "B1",
+      "descriptors": ["B1-R-02"],
+      "difficulty": 1250,
+      "prompt": "Hva hadde Daniel forstått på slutten?",
+      "options": [
+        "At hytta handler om å slappe av og ikke gjøre noe",
+        "At hytta var for liten",
+        "At han aldri ville dra dit igjen"
+      ],
+      "answer": 0
+    }
+  ]
+}

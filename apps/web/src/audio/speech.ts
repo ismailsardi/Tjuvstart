@@ -4,8 +4,12 @@
  * falls back to the browser's own Norwegian voice when there is one.
  */
 
-/** Same rule as the content CLI: split after . ! ? … (not after a digit, so "3. mars" stays). */
-const SENTENCE_BREAK = /(?<=(?<!\d)[.!?…]»?)\s+|\n+/;
+/**
+ * Same rule as the content CLI: split after . ! ? … when the next sentence starts with a capital,
+ * a digit or a quote. Not after a digit, so "3. mars" stays, and not before a lower-case word, so
+ * «Hei!» sa Per stays one line.
+ */
+const SENTENCE_BREAK = /(?<=(?<!\d)[.!?…]»?)\s+(?=[A-ZÆØÅÉ0-9«–"])|\n+/;
 
 export function normalize(text: string): string {
   return text.replace(/\s+/g, ' ').trim();

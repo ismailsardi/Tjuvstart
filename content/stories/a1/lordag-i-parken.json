@@ -1,0 +1,64 @@
+{
+  "$schema": "../../schema/story.schema.json",
+  "id": "story-lordag-i-parken",
+  "level": "A1",
+  "title": "Lørdag i parken",
+  "teaser": "Sola skinner, og Maria og Eva tar med mat til parken.",
+  "review": "pending",
+  "paragraphs": [
+    "Det er lørdag, og sola skinner. Maria og Eva vil gå en tur i parken. De tar med mat: brød, ost, epler og kaffe.",
+    "I parken er det mange folk. Noen spiller fotball, og noen ligger på gresset. Maria og Eva setter seg under et stort tre.",
+    "«Så fint vær!» sier Eva.",
+    "«Ja, i Norge må vi ut når sola skinner», sier Maria.",
+    "Plutselig blir himmelen grå. Det begynner å regne. Mye!",
+    "Alle løper. Maria og Eva tar maten og løper til en kafé. De er våte og kalde, men de ler.",
+    "På kafeen kjøper de to kopper varm sjokolade. Ute regner det fortsatt. Eva ser på Maria.",
+    "«Neste lørdag tar vi med paraply.»"
+  ],
+  "questions": [
+    {
+      "id": "story-lordag-i-parken-01",
+      "type": "multiple-choice",
+      "skill": "reading",
+      "level": "A1",
+      "descriptors": ["A1-R-02"],
+      "difficulty": 700,
+      "prompt": "Hva gjør Maria og Eva på lørdag?",
+      "options": ["De går en tur i parken", "De spiller fotball", "De jobber"],
+      "answer": 0
+    },
+    {
+      "id": "story-lordag-i-parken-02",
+      "type": "multiple-choice",
+      "skill": "reading",
+      "level": "A1",
+      "descriptors": ["A1-R-02"],
+      "difficulty": 750,
+      "prompt": "Hvor setter de seg?",
+      "options": ["Under et stort tre", "På en kafé", "Ved vannet"],
+      "answer": 0
+    },
+    {
+      "id": "story-lordag-i-parken-03",
+      "type": "multiple-choice",
+      "skill": "reading",
+      "level": "A1",
+      "descriptors": ["A1-R-02"],
+      "difficulty": 850,
+      "prompt": "Hva skjer etter en stund?",
+      "options": ["Det begynner å regne", "Det begynner å snø", "Parken stenger"],
+      "answer": 0
+    },
+    {
+      "id": "story-lordag-i-parken-04",
+      "type": "multiple-choice",
+      "skill": "reading",
+      "level": "A1",
+      "descriptors": ["A1-R-02"],
+      "difficulty": 900,
+      "prompt": "Hva vil Eva ta med neste lørdag?",
+      "options": ["En paraply", "Mer mat", "En varm jakke"],
+      "answer": 0
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "$schema": "../../schema/story.schema.json",
+  "id": "story-intervjuet",
+  "level": "B1",
+  "title": "Intervjuet",
+  "teaser": "Nina kommer i dress til et jobbintervju og møter en sjef i ullgenser.",
+  "review": "pending",
+  "paragraphs": [
+    "Nina hadde søkt på over tretti stillinger siden hun flyttet til Oslo. Hun hadde fått noen svar, men stort sett var det korte e-poster som begynte med «Takk for søknaden din. Dessverre …». Så en tirsdag ringte telefonen. Det var et firma som lagde programvare for sykehus, og de ville gjerne invitere henne til intervju.",
+    "Nina forberedte seg godt. Hun leste alt hun fant om firmaet, øvde på svar foran speilet og kjøpte en ny dress. I hjemlandet hennes var intervjuer svært formelle, og hun ville gjøre et godt inntrykk.",
+    "Da hun kom til kontoret, ble hun møtt av en mann i jeans og ullgenser. «Hei, jeg heter Per. Vil du ha kaffe?» Hun trodde han jobbet i resepsjonen, men det viste seg at han var daglig leder. Ingen andre hadde dress, og Nina følte seg plutselig altfor pyntet.",
+    "Intervjuet var annerledes enn hun hadde forventet. Per og en utvikler som het Kristin spurte ikke bare om utdanning og erfaring. De ville vite hvordan hun samarbeidet med andre, hva hun gjorde når hun var uenig med sjefen, og hva hun likte å gjøre på fritiden. Hver gang hun sa «jeg», spurte de hva teamet hennes hadde gjort.",
+    "Mot slutten spurte Kristin om Nina hadde noen spørsmål. Nina hadde forberedt seg på å svare, ikke på å spørre. Hun tenkte seg om og spurte hvordan en vanlig arbeidsdag så ut. Per fortalte om fleksibel arbeidstid, hjemmekontor på fredager og en kultur der alle kunne si fra. «Her er det lov å si at sjefen tar feil», sa han og lo.",
+    "På vei hjem var Nina usikker. Hadde hun vært for stille? For formell? Hun ringte søsteren sin og fortalte om dressen, kaffen og alle spørsmålene om samarbeid.",
+    "Tre dager senere ringte Per igjen. De ville gjerne tilby henne jobben. «Vi likte at du var ærlig», sa han. «Og du kan godt komme i jeans på mandag.»"
+  ],
+  "questions": [
+    {
+      "id": "story-intervjuet-01",
+      "type": "multiple-choice",
+      "skill": "reading",
+      "level": "B1",
+      "descriptors": ["B1-R-01"],
+      "difficulty": 1150,
+      "prompt": "Hvordan hadde jobbsøkingen gått før intervjuet?",
+      "options": [
+        "Hun hadde fått mange nei",
+        "Hun hadde fått flere tilbud",
+        "Hun hadde ikke søkt på noe"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "story-intervjuet-02",
+      "type": "multiple-choice",
+      "skill": "reading",
+      "level": "B1",
+      "descriptors": ["B1-R-01"],
+      "difficulty": 1150,
+      "prompt": "Hvorfor følte Nina seg altfor pyntet?",
+      "options": ["De andre hadde vanlige klær", "Dressen hadde feil farge", "Hun kom for sent"],
+      "answer": 0
+    },
+    {
+      "id": "story-intervjuet-03",
+      "type": "multiple-choice",
+      "skill": "reading",
+      "level": "B1",
+      "descriptors": ["B1-R-01"],
+      "difficulty": 1200,
+      "prompt": "Hva handlet mange av spørsmålene om?",
+      "options": ["Hvordan hun samarbeidet med andre", "Bare utdanningen hennes", "Lønn og ferie"],
+      "answer": 0
+    },
+    {
+      "id": "story-intervjuet-04",
+      "type": "multiple-choice",
+      "skill": "reading",
+      "level": "B1",
+      "descriptors": ["B1-R-01"],
+      "difficulty": 1200,
+      "prompt": "Hva sa Per om kulturen på kontoret?",
+      "options": [
+        "Alle kan si fra, også til sjefen",
+        "Man gjør alltid som sjefen sier",
+        "Alle jobber hjemmefra hver dag"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "story-intervjuet-05",
+      "type": "multiple-choice",
+      "skill": "reading",
+      "level": "B1",
+      "descriptors": ["B1-R-02"],
+      "difficulty": 1250,
+      "prompt": "Hvorfor fikk Nina jobben, ifølge Per?",
+      "options": ["Fordi hun var ærlig", "Fordi hun kom i dress", "Fordi hun kunne mye om sykehus"],
+      "answer": 0
+    }
+  ]
+}

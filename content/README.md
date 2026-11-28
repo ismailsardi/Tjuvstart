@@ -5,6 +5,7 @@ Lessons, word cards, native-language packs and the CEFR descriptor map, stored a
 ```
 descriptors.json        CEFR can-do statements with stable IDs, e.g. A2-R-01
 lessons/<level>/*.json  one file per lesson
+stories/<level>/*.json  one file per graded story
 l1/<language>/pack.json native-language pack, folder named by ISO 639-1 code
 vocab/<level>/*.json    word card decks (see vocab/README.md)
 alphabet.json           the 29 letters for the alphabet page, each with its name and an example word
@@ -18,6 +19,10 @@ Every lesson has a `review` status, `pending` or `approved`. New lessons, and le
 [docs/content-coverage.md](../docs/content-coverage.md) maps the situations and grammar a learner needs at each level to the lessons that cover them, and lists the gaps to write next.
 
 `tracks.json` groups lessons into guided paths. Each track has a `level`: the home screen only suggests A1 tracks to learners whose estimated level is still A1.
+
+## Stories
+
+Short original stories for extensive reading, grouped by level (see [ADR 0017](../docs/adr/0017-graded-stories.md)). Each has a Norwegian `teaser` for the story list, `paragraphs` (one paragraph or line of dialogue each) and two or more multiple-choice reading `questions` at the story's level, right answer first. Ids start with `story-`. Stories follow the lesson rules: every word has a word card, and new or changed stories are `"review": "pending"`. Stories are written for this project, never adapted from a published book.
 
 ## Items
 

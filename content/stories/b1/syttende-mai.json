@@ -1,0 +1,81 @@
+{
+  "$schema": "../../schema/story.schema.json",
+  "id": "story-syttende-mai",
+  "level": "B1",
+  "title": "17. mai",
+  "teaser": "Marco feirer nasjonaldagen for første gang og blir mer rørt enn han trodde.",
+  "review": "pending",
+  "paragraphs": [
+    "Marco hadde hørt om 17. mai lenge før han flyttet til Norge, men han hadde ikke forstått hvor stor dagen var. I ukene før snakket alle om det samme: Hvem skulle ha på seg bunad? Hvor skulle de spise frokost? Skulle barna gå i toget?",
+    "Datteren hans, Sofia, gikk i første klasse. Hun hadde øvd på sanger i flere uker og laget et lite flagg på skolen. Marco forsto ikke alle ordene i sangene, men han nynnet med når hun sang hjemme.",
+    "Naboene i oppgangen hadde invitert dem på frokost. Klokka åtte om morgenen var stua full av folk. Noen hadde bunad, andre hadde dress eller fin kjole. Det var eggerøre, røkt laks, rundstykker og kaker på bordet. Marco hadde tatt med en kake fra hjemlandet, og den ble spist opp med en gang.",
+    "Etterpå gikk de til skolen. Barnetoget gikk gjennom gatene med flagg, korps og hundrevis av barn som ropte «Hurra!». Sofia gikk i fjerde rekke. Da hun fikk øye på faren sin, vinket hun så ivrig at hun nesten mistet flagget.",
+    "Marco ble overrasket over hvor rørt han ble. Han hadde ventet seg noe militært, med soldater og våpen. I stedet var det barna som sto i sentrum. En eldre mann ved siden av ham forklarte at det nettopp var poenget: Dagen skulle feire friheten og grunnloven, ikke makt.",
+    "Resten av dagen spiste de is og pølser, akkurat som alle andre. Om kvelden var Sofia så sliten at hun sovnet på sofaen med flagget i hånda. Marco satt lenge og så ut av vinduet. For første gang følte han at han ikke bare bodde i Norge. Han hørte til her."
+  ],
+  "questions": [
+    {
+      "id": "story-syttende-mai-01",
+      "type": "multiple-choice",
+      "skill": "reading",
+      "level": "B1",
+      "descriptors": ["B1-R-01"],
+      "difficulty": 1150,
+      "prompt": "Hva snakket folk om i ukene før 17. mai?",
+      "options": ["Klær, frokost og barnetoget", "Ferie og reiser", "Valget og politikk"],
+      "answer": 0
+    },
+    {
+      "id": "story-syttende-mai-02",
+      "type": "multiple-choice",
+      "skill": "reading",
+      "level": "B1",
+      "descriptors": ["B1-R-01"],
+      "difficulty": 1150,
+      "prompt": "Hva tok Marco med til frokosten?",
+      "options": ["En kake fra hjemlandet", "Røkt laks", "Rundstykker"],
+      "answer": 0
+    },
+    {
+      "id": "story-syttende-mai-03",
+      "type": "multiple-choice",
+      "skill": "reading",
+      "level": "B1",
+      "descriptors": ["B1-R-01"],
+      "difficulty": 1200,
+      "prompt": "Hva hadde Marco ventet seg av dagen?",
+      "options": ["Noe militært", "Et stort barnetog", "En stille dag hjemme"],
+      "answer": 0
+    },
+    {
+      "id": "story-syttende-mai-04",
+      "type": "multiple-choice",
+      "skill": "reading",
+      "level": "B1",
+      "descriptors": ["B1-R-01"],
+      "difficulty": 1250,
+      "prompt": "Hva er poenget med dagen, ifølge den eldre mannen?",
+      "options": [
+        "Å feire friheten og grunnloven",
+        "Å vise fram soldatene",
+        "Å spise så mye is som mulig"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "story-syttende-mai-05",
+      "type": "multiple-choice",
+      "skill": "reading",
+      "level": "B1",
+      "descriptors": ["B1-R-02"],
+      "difficulty": 1200,
+      "prompt": "Hvordan følte Marco seg på slutten av dagen?",
+      "options": [
+        "At han hørte til i Norge",
+        "At han savnet hjemlandet",
+        "At dagen hadde vært for lang"
+      ],
+      "answer": 0
+    }
+  ]
+}

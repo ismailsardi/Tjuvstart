@@ -1,0 +1,79 @@
+{
+  "$schema": "../../schema/story.schema.json",
+  "id": "story-den-forste-snoen",
+  "level": "A2",
+  "title": "Den første snøen",
+  "teaser": "En morgen i november er alt hvitt, og Elif har feil sko.",
+  "review": "pending",
+  "paragraphs": [
+    "Elif kom til Oslo i august. Hele høsten sa kollegaene det samme til henne: «Bare vent til vinteren!»",
+    "En morgen i november så hun ut av vinduet. Alt var hvitt. Bilene, husene og gata var dekket av snø. Elif tok bilder og sendte dem til familien sin.",
+    "Hun tok på seg de vanlige skoene og den tynne jakka og gikk ut. Etter fem minutter var føttene våte og kalde. Det var is på fortauet, og hun falt nesten to ganger.",
+    "På jobben så kollegaen Jonas på skoene hennes. «Har du ikke vintersko?» Elif ristet på hodet.",
+    "«Du trenger gode sko, ull og en varm jakke», sa han. «Det finnes ikke dårlig vær, bare dårlige klær.»",
+    "På lørdag dro Elif til en sportsbutikk. Hun kjøpte vintersko, en ullgenser, votter og en lue. Det ble dyrt, men selgeren sa at klærne kunne vare i mange år.",
+    "På søndag gikk hun en lang tur i skogen ved Sognsvann. Snøen knirket under skoene, og lufta var kald og frisk. Mange gikk på ski, og små barn med røde kinn kom forbi henne. Hun frøs ikke i det hele tatt.",
+    "Da hun kom hjem, skrev hun til Jonas: «Du hadde rett. Jeg tror jeg kommer til å like vinteren.»"
+  ],
+  "questions": [
+    {
+      "id": "story-den-forste-snoen-01",
+      "type": "multiple-choice",
+      "skill": "reading",
+      "level": "A2",
+      "descriptors": ["A2-R-01"],
+      "difficulty": 950,
+      "prompt": "Når kom den første snøen?",
+      "options": ["I november", "I august", "I januar"],
+      "answer": 0
+    },
+    {
+      "id": "story-den-forste-snoen-02",
+      "type": "multiple-choice",
+      "skill": "reading",
+      "level": "A2",
+      "descriptors": ["A2-R-01"],
+      "difficulty": 1000,
+      "prompt": "Hvorfor ble føttene våte?",
+      "options": ["Hun hadde vanlige sko", "Hun falt i vannet", "Det regnet"],
+      "answer": 0
+    },
+    {
+      "id": "story-den-forste-snoen-03",
+      "type": "multiple-choice",
+      "skill": "reading",
+      "level": "A2",
+      "descriptors": ["A2-R-01"],
+      "difficulty": 1100,
+      "prompt": "Hva mente Jonas?",
+      "options": [
+        "Med riktige klær er været ikke et problem",
+        "Det er farlig å gå ut om vinteren",
+        "Hun burde ta bussen"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "story-den-forste-snoen-04",
+      "type": "multiple-choice",
+      "skill": "reading",
+      "level": "A2",
+      "descriptors": ["A2-R-01"],
+      "difficulty": 1000,
+      "prompt": "Hva kjøpte Elif?",
+      "options": ["Vintersko, ullgenser, votter og lue", "Ski og en ny jakke", "Bare en lue"],
+      "answer": 0
+    },
+    {
+      "id": "story-den-forste-snoen-05",
+      "type": "multiple-choice",
+      "skill": "reading",
+      "level": "A2",
+      "descriptors": ["A2-R-01"],
+      "difficulty": 1050,
+      "prompt": "Hvordan hadde hun det på turen?",
+      "options": ["Hun frøs ikke", "Hun var kald", "Hun falt mange ganger"],
+      "answer": 0
+    }
+  ]
+}

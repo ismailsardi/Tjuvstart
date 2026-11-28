@@ -1,0 +1,297 @@
+{
+  "$schema": "../../schema/vocab-deck.schema.json",
+  "level": "A2",
+  "topic": "stories",
+  "title": "Ord fra fortellingene",
+  "review": "pending",
+  "cards": [
+    {
+      "id": "agurk",
+      "nb": "agurk",
+      "pos": "noun",
+      "gender": "en",
+      "forms": ["agurk", "agurken", "agurker", "agurkene"],
+      "example": "Hun har agurk på brødskiva."
+    },
+    {
+      "id": "brodskive",
+      "nb": "brødskive",
+      "pos": "noun",
+      "gender": "ei",
+      "forms": ["brødskive", "brødskiva", "brødskiven", "brødskiver", "brødskivene"],
+      "example": "Jeg spiser to brødskiver til lunsj."
+    },
+    {
+      "id": "dame",
+      "nb": "dame",
+      "pos": "noun",
+      "gender": "ei",
+      "forms": ["dame", "dama", "damen", "damer", "damene"],
+      "example": "Naboen er en eldre dame."
+    },
+    {
+      "id": "datamaskin",
+      "nb": "datamaskin",
+      "pos": "noun",
+      "gender": "en",
+      "forms": ["datamaskin", "datamaskinen", "datamaskiner", "datamaskinene"],
+      "example": "Nøkkelen lå ved datamaskinen."
+    },
+    {
+      "id": "dekke",
+      "nb": "dekke",
+      "pos": "verb",
+      "forms": ["dekke", "dekt", "dekka", "dekte", "dekker", "dekket"],
+      "example": "Gata var dekket av snø."
+    },
+    {
+      "id": "flau",
+      "nb": "flau",
+      "pos": "adjective",
+      "forms": ["flau", "flaue", "flaut", "flauere", "flauest", "flaueste"],
+      "example": "Han var litt flau."
+    },
+    {
+      "id": "forandre",
+      "nb": "forandre",
+      "pos": "verb",
+      "forms": ["forandre", "forandra", "forandrer", "forandret"],
+      "example": "Byen har forandret seg mye."
+    },
+    {
+      "id": "fortau",
+      "nb": "fortau",
+      "pos": "noun",
+      "gender": "et",
+      "forms": ["fortau", "fortaua", "fortauer", "fortauet", "fortauene"],
+      "example": "Det er is på fortauet."
+    },
+    {
+      "id": "frisk",
+      "nb": "frisk",
+      "pos": "adjective",
+      "forms": ["frisk", "friske", "friskt", "friskere", "friskest", "friskeste"],
+      "example": "Lufta er kald og frisk."
+    },
+    {
+      "id": "fryse",
+      "nb": "fryse",
+      "pos": "verb",
+      "forms": ["fryse", "frøs", "frøys", "fryser", "frosset"],
+      "example": "Jeg fryser, kan vi gå inn?"
+    },
+    {
+      "id": "halvtime",
+      "nb": "halvtime",
+      "pos": "noun",
+      "gender": "en",
+      "forms": ["halvtime", "halvtimen", "halvtimer", "halvtimene"],
+      "example": "Bussen kommer om en halvtime."
+    },
+    {
+      "id": "hvit",
+      "nb": "hvit",
+      "pos": "adjective",
+      "forms": ["hvit", "hvite", "hvitt", "hvitere", "hvitest", "hviteste"],
+      "example": "Alt var hvitt av snø."
+    },
+    {
+      "id": "knirke",
+      "nb": "knirke",
+      "pos": "verb",
+      "forms": ["knirke", "knirka", "knirker", "knirket"],
+      "example": "Snøen knirker under skoene."
+    },
+    {
+      "id": "leverpostei",
+      "nb": "leverpostei",
+      "pos": "noun",
+      "gender": "en",
+      "forms": ["leverpostei", "leverposteien", "leverposteier", "leverposteiene"],
+      "example": "Mange spiser leverpostei på brødskiva."
+    },
+    {
+      "id": "lomme",
+      "nb": "lomme",
+      "pos": "noun",
+      "gender": "ei",
+      "forms": ["lomme", "lomma", "lommen", "lommer", "lommene"],
+      "example": "Telefonen ligger i lomma."
+    },
+    {
+      "id": "lue",
+      "nb": "lue",
+      "pos": "noun",
+      "gender": "ei",
+      "forms": ["lue", "lua", "luen", "luer", "luene"],
+      "example": "Ta på deg lua, det er kaldt."
+    },
+    {
+      "id": "lase",
+      "nb": "låse",
+      "pos": "verb",
+      "forms": ["låse", "låst", "låser", "låste"],
+      "example": "Husk å låse døra."
+    },
+    {
+      "id": "matboks",
+      "nb": "matboks",
+      "pos": "noun",
+      "gender": "en",
+      "forms": ["matboks", "matboksen", "matbokser", "matboksene"],
+      "example": "Matpakka ligger i matboksen."
+    },
+    {
+      "id": "nokkel",
+      "nb": "nøkkel",
+      "pos": "noun",
+      "gender": "en",
+      "forms": ["nøkkel", "nøkler", "nøklene", "nøkkelen"],
+      "example": "Jeg finner ikke nøkkelen."
+    },
+    {
+      "id": "passord",
+      "nb": "passord",
+      "pos": "noun",
+      "gender": "et",
+      "forms": ["passord", "passorda", "passordet", "passordene"],
+      "example": "Jeg har glemt passordet."
+    },
+    {
+      "id": "pult",
+      "nb": "pult",
+      "pos": "noun",
+      "gender": "en",
+      "forms": ["pult", "pulten", "pulter", "pultene"],
+      "example": "Alle satt ved pulten sin."
+    },
+    {
+      "id": "riste",
+      "nb": "riste",
+      "pos": "verb",
+      "forms": ["riste", "rista", "rister", "ristet"],
+      "example": "Hun rister på hodet."
+    },
+    {
+      "id": "salat",
+      "nb": "salat",
+      "pos": "noun",
+      "gender": "en",
+      "forms": ["salat", "salaten", "salater", "salatene"],
+      "example": "Han kjøpte en salat i kantina."
+    },
+    {
+      "id": "samtidig",
+      "nb": "samtidig",
+      "pos": "adverb",
+      "forms": ["samtidig"],
+      "example": "Alle reiste seg samtidig."
+    },
+    {
+      "id": "sekk",
+      "nb": "sekk",
+      "pos": "noun",
+      "gender": "en",
+      "forms": ["sekk", "sekken", "sekker", "sekkene"],
+      "example": "Han har mat i sekken."
+    },
+    {
+      "id": "selger",
+      "nb": "selger",
+      "pos": "noun",
+      "gender": "en",
+      "forms": ["selger", "selgere", "selgeren", "selgerne"],
+      "example": "Selgeren hjalp meg med skoene."
+    },
+    {
+      "id": "smore",
+      "nb": "smøre",
+      "pos": "verb",
+      "forms": ["smøre", "smurt", "smurte", "smører"],
+      "example": "Hun smører matpakke hver morgen."
+    },
+    {
+      "id": "sportsbutikk",
+      "nb": "sportsbutikk",
+      "pos": "noun",
+      "gender": "en",
+      "forms": ["sportsbutikk", "sportsbutikken", "sportsbutikker", "sportsbutikkene"],
+      "example": "Hun kjøpte ski i en sportsbutikk."
+    },
+    {
+      "id": "stikke",
+      "nb": "stikke",
+      "pos": "verb",
+      "forms": ["stikke", "stakk", "stikker", "stukket"],
+      "example": "Han stakk hånda i lomma."
+    },
+    {
+      "id": "sulten",
+      "nb": "sulten",
+      "pos": "adjective",
+      "forms": ["sulten", "sultne", "sultent", "sultnere", "sultnest", "sultneste"],
+      "example": "Jeg er sulten, skal vi spise?"
+    },
+    {
+      "id": "suppe",
+      "nb": "suppe",
+      "pos": "noun",
+      "gender": "ei",
+      "forms": ["suppe", "suppa", "suppen", "supper", "suppene"],
+      "example": "Hun laget fiskesuppe."
+    },
+    {
+      "id": "tynn",
+      "nb": "tynn",
+      "pos": "adjective",
+      "forms": ["tynn", "tynt", "tynne", "tynnere", "tynnest", "tynneste"],
+      "example": "Jakka er for tynn til vinteren."
+    },
+    {
+      "id": "ull",
+      "nb": "ull",
+      "pos": "noun",
+      "gender": "ei",
+      "forms": ["ull", "ulla", "ullen", "uller", "ullene"],
+      "example": "Ull holder deg varm."
+    },
+    {
+      "id": "utleier",
+      "nb": "utleier",
+      "pos": "noun",
+      "gender": "en",
+      "forms": ["utleier", "utleiere", "utleieren", "utleierne"],
+      "example": "Jeg må ringe utleieren."
+    },
+    {
+      "id": "vare",
+      "nb": "vare",
+      "pos": "verb",
+      "forms": ["vare", "varer", "varte"],
+      "example": "Gode sko kan vare i mange år."
+    },
+    {
+      "id": "veldig",
+      "nb": "veldig",
+      "pos": "adverb",
+      "forms": ["veldig"],
+      "example": "Han var veldig sulten."
+    },
+    {
+      "id": "vintersko",
+      "nb": "vintersko",
+      "pos": "noun",
+      "gender": "en",
+      "forms": ["vintersko", "vinterskoa", "vinterskoen", "vinterskoene"],
+      "example": "Du trenger vintersko i Oslo."
+    },
+    {
+      "id": "vott",
+      "nb": "vott",
+      "pos": "noun",
+      "gender": "en",
+      "forms": ["vott", "votten", "votter", "vottene"],
+      "example": "Husk vottene, det er kaldt."
+    }
+  ]
+}

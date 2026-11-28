@@ -1,0 +1,77 @@
+{
+  "$schema": "../../schema/story.schema.json",
+  "id": "story-lunsj-klokka-elleve",
+  "level": "A2",
+  "title": "Lunsj klokka elleve",
+  "teaser": "Omar begynner i ny jobb og lærer at lunsj i Norge kommer tidlig.",
+  "review": "pending",
+  "paragraphs": [
+    "Omar begynte i en ny jobb på et kontor i sentrum. Den første dagen fikk han mye informasjon: passord, møter og mange nye navn.",
+    "Klokka elleve reiste alle seg samtidig. «Lunsj!» sa kollegaen Lina. Omar så på klokka. Elleve? Han var ikke sulten ennå. Hjemme spiste han lunsj klokka ett eller to.",
+    "I kantina tok kollegaene fram matpakkene sine: brødskiver med ost, leverpostei og agurk. Omar hadde ingen matpakke, så han kjøpte en salat. Den kostet hundre og tjue kroner.",
+    "Lunsjen tok bare tjue minutter. Ingen snakket om jobb. De snakket om været, om hytta og om en film. Klokka halv tolv satt alle ved pulten igjen.",
+    "Klokka fire tok kollegaene jakkene sine og gikk.",
+    "«Skal du ikke hjem?» spurte Lina.",
+    "«Nå allerede?» sa Omar.",
+    "Lina lo. «Vi begynner tidlig, og vi slutter tidlig. Mange må hente barna i barnehagen.»",
+    "Den kvelden gikk Omar i butikken. Han kjøpte brød, ost og en matboks. Neste morgen smurte han tre brødskiver. Klokka elleve satt han i kantina med de andre.",
+    "«Du lærer fort», sa Lina."
+  ],
+  "questions": [
+    {
+      "id": "story-lunsj-klokka-elleve-01",
+      "type": "multiple-choice",
+      "skill": "reading",
+      "level": "A2",
+      "descriptors": ["A2-R-01"],
+      "difficulty": 950,
+      "prompt": "Når spiste kollegaene lunsj?",
+      "options": ["Klokka elleve", "Klokka ett", "Klokka tolv"],
+      "answer": 0
+    },
+    {
+      "id": "story-lunsj-klokka-elleve-02",
+      "type": "multiple-choice",
+      "skill": "reading",
+      "level": "A2",
+      "descriptors": ["A2-R-01"],
+      "difficulty": 1000,
+      "prompt": "Hva spiste Omar den første dagen?",
+      "options": ["En salat han kjøpte", "Brødskiver hjemmefra", "Fiskesuppe"],
+      "answer": 0
+    },
+    {
+      "id": "story-lunsj-klokka-elleve-03",
+      "type": "multiple-choice",
+      "skill": "reading",
+      "level": "A2",
+      "descriptors": ["A2-R-01"],
+      "difficulty": 1000,
+      "prompt": "Hva snakket de om i lunsjen?",
+      "options": ["Været, hytta og en film", "Jobben", "Møtene den dagen"],
+      "answer": 0
+    },
+    {
+      "id": "story-lunsj-klokka-elleve-04",
+      "type": "multiple-choice",
+      "skill": "reading",
+      "level": "A2",
+      "descriptors": ["A2-R-01"],
+      "difficulty": 1050,
+      "prompt": "Hvorfor går mange hjem klokka fire?",
+      "options": ["De må hente barna i barnehagen", "De er syke", "Kontoret stenger klokka fire"],
+      "answer": 0
+    },
+    {
+      "id": "story-lunsj-klokka-elleve-05",
+      "type": "multiple-choice",
+      "skill": "reading",
+      "level": "A2",
+      "descriptors": ["A2-R-01"],
+      "difficulty": 1000,
+      "prompt": "Hva gjorde Omar neste morgen?",
+      "options": ["Han smurte matpakke", "Han kjøpte en salat", "Han kom for sent"],
+      "answer": 0
+    }
+  ]
+}

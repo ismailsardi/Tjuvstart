@@ -383,6 +383,22 @@ const en = {
   reminderStart2: "Little and often is what works. Today's practice is ready.",
   reminderLast:
     "That's the last reminder for now. {name} will be here whenever you want to pick Norwegian back up.",
+  navStories: 'Stories',
+  stories: 'Stories',
+  storiesIntro:
+    'Short stories written for each level, about everyday life in Norway. Tap a word to see what it means.',
+  storyLength: '{words} words · {minutes} min',
+  storyRead: 'Read',
+  storyTapHint: 'Tap a word to see what it means.',
+  storyQuestions: 'Answer {n} questions',
+  storyQuestionsIntro:
+    'Finished reading? A few questions check what you understood, and the new words go to your word cards.',
+  storyAddWord: 'Add to my words',
+  storyWordAdded: 'In your word cards',
+  storyCloseWord: 'Close',
+  allStories: 'All stories',
+  storyNotFound: 'Story not found.',
+  storyListen: 'Listen to the story',
 } as const;
 
 export type StringKey = keyof typeof en;
@@ -780,6 +796,22 @@ const fr: Record<StringKey, string> = {
   reminderStart2: 'Un peu chaque jour, c’est ce qui marche. La pratique du jour est prête.',
   reminderLast:
     'C’est le dernier rappel pour l’instant. {name} sera là quand vous voudrez reprendre le norvégien.',
+  navStories: 'Histoires',
+  stories: 'Histoires',
+  storiesIntro:
+    'De courtes histoires écrites pour chaque niveau, sur la vie quotidienne en Norvège. Touchez un mot pour voir ce qu’il veut dire.',
+  storyLength: '{words} mots · {minutes} min',
+  storyRead: 'Lire',
+  storyTapHint: 'Touchez un mot pour voir ce qu’il veut dire.',
+  storyQuestions: 'Répondre à {n} questions',
+  storyQuestionsIntro:
+    'Vous avez fini de lire ? Quelques questions vérifient ce que vous avez compris, et les nouveaux mots rejoignent vos cartes de vocabulaire.',
+  storyAddWord: 'Ajouter à mes mots',
+  storyWordAdded: 'Dans vos cartes de vocabulaire',
+  storyCloseWord: 'Fermer',
+  allStories: 'Toutes les histoires',
+  storyNotFound: 'Histoire introuvable.',
+  storyListen: 'Écouter l’histoire',
 };
 
 const dictionaries: Record<UiLanguage, Record<StringKey, string>> = { en, fr, de, es };

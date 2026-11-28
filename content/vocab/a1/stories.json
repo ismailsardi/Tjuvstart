@@ -1,0 +1,145 @@
+{
+  "$schema": "../../schema/vocab-deck.schema.json",
+  "level": "A1",
+  "topic": "stories",
+  "title": "Ord fra fortellingene",
+  "review": "pending",
+  "cards": [
+    {
+      "id": "bussholdeplass",
+      "nb": "bussholdeplass",
+      "pos": "noun",
+      "gender": "en",
+      "forms": ["bussholdeplass", "bussholdeplassen", "bussholdeplasser", "bussholdeplassene"],
+      "example": "Han venter på bussholdeplassen."
+    },
+    {
+      "id": "fram",
+      "nb": "fram",
+      "pos": "adverb",
+      "forms": ["fram"],
+      "example": "Han går fram til sjåføren."
+    },
+    {
+      "id": "gress",
+      "nb": "gress",
+      "pos": "noun",
+      "gender": "et",
+      "forms": ["gress", "gressa", "gresset", "gressene"],
+      "example": "Noen ligger på gresset."
+    },
+    {
+      "id": "gra",
+      "nb": "grå",
+      "pos": "adjective",
+      "forms": ["grå", "gråe", "grått", "gråere", "gråest", "gråeste"],
+      "example": "Himmelen blir grå."
+    },
+    {
+      "id": "hans",
+      "nb": "hans",
+      "pos": "determiner",
+      "forms": ["hans"],
+      "example": "Det er hans første dag."
+    },
+    {
+      "id": "hennes",
+      "nb": "hennes",
+      "pos": "determiner",
+      "forms": ["hennes"],
+      "example": "Det er jakka hennes."
+    },
+    {
+      "id": "himmel",
+      "nb": "himmel",
+      "pos": "noun",
+      "gender": "en",
+      "forms": ["himmel", "himler", "himlene", "himmelen"],
+      "example": "Himmelen er blå i dag."
+    },
+    {
+      "id": "jakke",
+      "nb": "jakke",
+      "pos": "noun",
+      "gender": "ei",
+      "forms": ["jakke", "jakka", "jakken", "jakker", "jakkene"],
+      "example": "Hun tar på seg jakka."
+    },
+    {
+      "id": "kopp",
+      "nb": "kopp",
+      "pos": "noun",
+      "gender": "en",
+      "forms": ["kopp", "koppen", "kopper", "koppene"],
+      "example": "En kopp kaffe, takk."
+    },
+    {
+      "id": "nervos",
+      "nb": "nervøs",
+      "pos": "adjective",
+      "forms": ["nervøs", "nervøse", "nervøst"],
+      "example": "Ali blir nervøs."
+    },
+    {
+      "id": "ost",
+      "nb": "ost",
+      "pos": "noun",
+      "gender": "en",
+      "forms": ["ost", "osten", "oster", "ostene"],
+      "example": "Hun kjøper brød og ost."
+    },
+    {
+      "id": "paraply",
+      "nb": "paraply",
+      "pos": "noun",
+      "gender": "en",
+      "forms": ["paraply", "paraplyen", "paraplyer", "paraplyene"],
+      "example": "Ta med paraply, det regner."
+    },
+    {
+      "id": "park",
+      "nb": "park",
+      "pos": "noun",
+      "gender": "en",
+      "forms": ["park", "parken", "parker", "parkene"],
+      "example": "De går en tur i parken."
+    },
+    {
+      "id": "plutselig",
+      "nb": "plutselig",
+      "pos": "adverb",
+      "forms": ["plutselig"],
+      "example": "Plutselig begynner det å regne."
+    },
+    {
+      "id": "sjokolade",
+      "nb": "sjokolade",
+      "pos": "noun",
+      "gender": "en",
+      "forms": ["sjokolade", "sjokoladen", "sjokolader", "sjokoladene"],
+      "example": "Vi drikker varm sjokolade."
+    },
+    {
+      "id": "start",
+      "nb": "start",
+      "pos": "noun",
+      "gender": "en",
+      "forms": ["start", "starten", "starter", "startene"],
+      "example": "Det er en god start."
+    },
+    {
+      "id": "varm",
+      "nb": "varm",
+      "pos": "adjective",
+      "forms": ["varm", "varme", "varmt", "varmere", "varmest", "varmeste"],
+      "example": "Kaffen er varm."
+    },
+    {
+      "id": "vat",
+      "nb": "våt",
+      "pos": "adjective",
+      "forms": ["våt", "våte", "vått", "våtere", "våtest", "våteste"],
+      "example": "Skoene er våte."
+    }
+  ]
+}

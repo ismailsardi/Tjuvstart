@@ -138,9 +138,22 @@ Still thin: gender (en/ei/et) and the definite form. Every lesson relies on them
 | A1-W-02 writing about yourself        | 11 items                                                                                                                                                                                                      |
 | A1-S, A2-S, B1-S speaking             | No scored items. Speaking is practised by shadowing each lesson text (hear, repeat, record and compare). A scored speaking item needs speech recognition and is out of scope while the app runs at zero cost. |
 
+## 4. Stories
+
+Graded stories for reading practice (see [ADR 0017](adr/0017-graded-stories.md)). Each ends with four or five reading questions.
+
+| Level | Stories                                                                 | Topics                                                          |
+| ----- | ----------------------------------------------------------------------- | --------------------------------------------------------------- |
+| A1    | `story-ingen-melk`, `story-feil-buss`, `story-lordag-i-parken`          | The first morning and the shop, the wrong bus, rain in the park |
+| A2    | `story-nokkelen`, `story-lunsj-klokka-elleve`, `story-den-forste-snoen` | Locked out and the neighbour, lunch at work, the first snow     |
+| B1    | `story-helg-pa-hytta`, `story-intervjuet`, `story-syttende-mai`         | A cabin weekend, a job interview, 17 May                        |
+
+Next: B2 stories, and at A2 and B1 stories that lean on the thin descriptors above (B1-R-02 personal letters and messages).
+
 ## Rules for new lessons
 
 - Same lesson format and item types as the rest (`multiple-choice`, `gap-fill`, `word-order`, `dictation`). Gap-fills list every answer a native speaker would accept.
 - Every word in a lesson text has a word card, with a meaning in every language pack.
 - New lessons are `"review": "pending"` until a native speaker has read them.
 - Texts are written for this project. Real documents (contracts, letters from NAV, notices) are imitated in form, simplified to the level, and never copied.
+- The same goes for stories: original writing in the graded-reader style, never adapted from a published book.

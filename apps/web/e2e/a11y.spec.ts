@@ -60,6 +60,8 @@ for (const colorScheme of ['light', 'dark'] as const) {
         ['#/placement', 'level check'],
         ['#/goal', 'daily goal'],
         ['#/troll', 'wardrobe'],
+        ['#/stories', 'stories'],
+        ['#/story/story-nokkelen', 'story'],
       ] as const) {
         await page.goto(`./${hash}`);
         await expect(page.getByRole('main')).toBeVisible();
@@ -107,6 +109,21 @@ for (const colorScheme of ['light', 'dark'] as const) {
       // The next lesson is now the filled block at the top of the page.
       await expect(page.getByRole('link', { name: /Start lesson$/ })).toBeVisible();
       await audit(page, 'home: daily goal met');
+    });
+
+    test('a story has no axe violations with a word looked up, or in its questions', async ({
+      page,
+    }) => {
+      await stubAudio(page);
+      await page.goto('./');
+      await chooseLanguages(page, 'English');
+      await page.goto('./#/story/story-helg-pa-hytta');
+      await page.locator('.story-text').getByRole('button', { name: 'hytta' }).first().click();
+      await expect(page.getByTestId('gloss')).toBeVisible();
+      await audit(page, 'story: word looked up');
+      await page.goto('./#/story/story-helg-pa-hytta/questions');
+      await expect(page.getByRole('main')).toBeVisible();
+      await audit(page, 'story: questions');
     });
 
     test('the daily session has no axe violations', async ({ page }) => {

@@ -18,6 +18,9 @@ export type Route =
   | { name: 'alphabet' }
   | { name: 'goal' }
   | { name: 'troll' }
+  | { name: 'stories' }
+  | { name: 'story'; storyId: string }
+  | { name: 'story-questions'; storyId: string }
   | { name: 'lesson'; lessonId: string }
   | { name: 'shadow'; lessonId: string };
 
@@ -57,6 +60,14 @@ export function parseRoute(hash: string): Route {
       return { name: 'goal' };
     case '#/troll':
       return { name: 'troll' };
+    case '#/stories':
+      return { name: 'stories' };
+  }
+  const story = /^#\/story\/(story-[a-z0-9-]+?)(\/questions)?$/.exec(hash);
+  if (story?.[1]) {
+    return story[2]
+      ? { name: 'story-questions', storyId: story[1] }
+      : { name: 'story', storyId: story[1] };
   }
   const lesson = /^#\/lesson\/([a-z0-9-]+)$/.exec(hash);
   if (lesson?.[1]) return { name: 'lesson', lessonId: lesson[1] };
@@ -86,6 +97,9 @@ export const meHref = '#/me';
 export const languagesHref = '#/languages';
 export const alphabetHref = '#/alphabet';
 export const lessonHref = (lessonId: string) => `#/lesson/${lessonId}`;
+export const storiesHref = '#/stories';
+export const storyHref = (storyId: string) => `#/story/${storyId}`;
+export const storyQuestionsHref = (storyId: string) => `#/story/${storyId}/questions`;
 export const shadowHref = (lessonId: string) => `#/shadow/${lessonId}`;
 export const deckHref = (deckId: string) => `#/words/${deckId}`;
 export const placementHref = '#/placement';

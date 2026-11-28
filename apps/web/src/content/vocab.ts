@@ -85,6 +85,11 @@ for (const card of byId.values()) {
   for (const form of card.forms) byForm.set(form, [...(byForm.get(form) ?? []), card.id]);
 }
 
+/** The cards that list a word form, such as both «et møte» and «å møte» for "møte". */
+export function cardsForWord(word: string): Card[] {
+  return (byForm.get(word.toLocaleLowerCase('nb')) ?? []).flatMap((id) => byId.get(id) ?? []);
+}
+
 /** Ids of the cards for every word in a text, in order of first appearance. */
 export function cardsInText(text: string): string[] {
   const ids = (text.toLocaleLowerCase('nb').match(/[a-zæøåé]+/g) ?? []).flatMap(

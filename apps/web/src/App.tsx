@@ -1,6 +1,7 @@
 import { lazy, Suspense } from 'react';
 import { useLiveQuery } from 'dexie-react-hooks';
 import { getLesson } from './content/lessons';
+import { getStory, storyLesson } from './content/stories';
 import { learnerPacks } from './content/packs';
 import { Home } from './components/Home';
 import { NavBar } from './components/NavBar';
@@ -11,7 +12,13 @@ import { I18nProvider } from './i18n/I18nProvider';
 import { useI18n } from './i18n/useI18n';
 import { uiLanguageFor } from './i18n/strings';
 import { isNativeApp } from './native/platform';
-import { homeHref, placementStartHref, useHashRoute } from './routing/useHashRoute';
+import {
+  homeHref,
+  placementStartHref,
+  storiesHref,
+  storyHref,
+  useHashRoute,
+} from './routing/useHashRoute';
 
 // Every screen except Today loads on first visit, so the first paint only needs Today. The
 // service worker precaches these chunks, so they still open offline. The AI screens are never
@@ -30,6 +37,10 @@ const DailySession = lazy(() =>
 );
 const DeckSession = lazy(() =>
   import('./components/DeckSession').then((m) => ({ default: m.DeckSession })),
+);
+const Stories = lazy(() => import('./components/Stories').then((m) => ({ default: m.Stories })));
+const StoryReader = lazy(() =>
+  import('./components/StoryReader').then((m) => ({ default: m.StoryReader })),
 );
 const Alphabet = lazy(() => import('./components/Alphabet').then((m) => ({ default: m.Alphabet })));
 const Words = lazy(() => import('./components/Words').then((m) => ({ default: m.Words })));
@@ -81,9 +92,16 @@ export function App() {
         <UpdatePrompt />
       )}
       {!needsOnboarding &&
-        !['lesson', 'shadow', 'deck', 'placement', 'practice', 'listening', 'daily'].includes(
-          route.name,
-        ) && <NavBar route={route} />}
+        ![
+          'lesson',
+          'shadow',
+          'deck',
+          'placement',
+          'practice',
+          'listening',
+          'daily',
+          'story-questions',
+        ].includes(route.name) && <NavBar route={route} />}
       <main
         className="shell"
         data-route={needsOnboarding ? 'onboarding' : route.name}
@@ -124,6 +142,9 @@ function Page({
   const { t } = useI18n();
   if (route.name === 'lessons') return <LessonList packs={packs} />;
   if (route.name === 'words') return <Words />;
+  if (route.name === 'stories') return <Stories />;
+  if (route.name === 'story' || route.name === 'story-questions')
+    return <StoryPage route={route} packs={packs} />;
   if (route.name === 'alphabet') return <Alphabet />;
   if (route.name === 'deck')
     return <DeckSession key={route.deckId} deckId={route.deckId} packs={packs} />;
@@ -150,6 +171,37 @@ function Page({
   }
   if (route.name === 'shadow') return <Shadowing key={lesson.id} lesson={lesson} />;
   return <LessonPlayer key={lesson.id} lesson={lesson} packs={packs} />;
+}
+
+/** A story to read, or its questions, which the lesson player asks with the story beside them. */
+function StoryPage({
+  route,
+  packs,
+}: {
+  route: Extract<ReturnType<typeof useHashRoute>, { storyId: string }>;
+  packs: ReturnType<typeof learnerPacks>;
+}) {
+  const { t } = useI18n();
+  const story = getStory(route.storyId);
+  if (!story) {
+    return (
+      <p>
+        {t('storyNotFound')} <a href={storiesHref}>{t('allStories')}</a>
+      </p>
+    );
+  }
+  if (route.name === 'story') return <StoryReader key={story.id} story={story} packs={packs} />;
+  return (
+    <LessonPlayer
+      key={story.id}
+      lesson={storyLesson(story)}
+      packs={packs}
+      closeHref={storyHref(story.id)}
+      doneLink={{ href: storiesHref, label: t('allStories') }}
+      canShadow={false}
+      foldText
+    />
+  );
 }
 
 function aiPage(route: ReturnType<typeof useHashRoute>, packs: ReturnType<typeof learnerPacks>) {

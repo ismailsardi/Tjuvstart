@@ -3981,6 +3981,399 @@
     },
     "husordensregel": {
       "meaning": "norma de la comunidad"
+    },
+    "bussholdeplass": {
+      "meaning": "parada de autobús"
+    },
+    "fram": {
+      "meaning": "hacia delante, hasta"
+    },
+    "gress": {
+      "meaning": "hierba"
+    },
+    "gra": {
+      "meaning": "gris"
+    },
+    "hans": {
+      "meaning": "su (de él)"
+    },
+    "hennes": {
+      "meaning": "su (de ella)"
+    },
+    "himmel": {
+      "meaning": "cielo"
+    },
+    "jakke": {
+      "meaning": "chaqueta"
+    },
+    "kopp": {
+      "meaning": "taza"
+    },
+    "nervos": {
+      "meaning": "nervioso"
+    },
+    "ost": {
+      "meaning": "queso"
+    },
+    "paraply": {
+      "meaning": "paraguas"
+    },
+    "park": {
+      "meaning": "parque"
+    },
+    "plutselig": {
+      "meaning": "de repente"
+    },
+    "sjokolade": {
+      "meaning": "chocolate"
+    },
+    "start": {
+      "meaning": "comienzo"
+    },
+    "varm": {
+      "meaning": "caliente"
+    },
+    "vat": {
+      "meaning": "mojado"
+    },
+    "agurk": {
+      "meaning": "pepino"
+    },
+    "brodskive": {
+      "meaning": "rebanada de pan"
+    },
+    "dame": {
+      "meaning": "señora"
+    },
+    "datamaskin": {
+      "meaning": "ordenador"
+    },
+    "dekke": {
+      "meaning": "cubrir"
+    },
+    "flau": {
+      "meaning": "avergonzado"
+    },
+    "forandre": {
+      "meaning": "cambiar"
+    },
+    "fortau": {
+      "meaning": "acera"
+    },
+    "frisk": {
+      "meaning": "fresco; sano"
+    },
+    "fryse": {
+      "meaning": "tener frío; congelar"
+    },
+    "halvtime": {
+      "meaning": "media hora"
+    },
+    "hvit": {
+      "meaning": "blanco"
+    },
+    "knirke": {
+      "meaning": "crujir"
+    },
+    "leverpostei": {
+      "meaning": "paté de hígado"
+    },
+    "lomme": {
+      "meaning": "bolsillo"
+    },
+    "lue": {
+      "meaning": "gorro"
+    },
+    "lase": {
+      "meaning": "cerrar con llave"
+    },
+    "matboks": {
+      "meaning": "fiambrera"
+    },
+    "nokkel": {
+      "meaning": "llave"
+    },
+    "passord": {
+      "meaning": "contraseña"
+    },
+    "pult": {
+      "meaning": "escritorio"
+    },
+    "riste": {
+      "meaning": "sacudir, negar con la cabeza"
+    },
+    "salat": {
+      "meaning": "ensalada"
+    },
+    "samtidig": {
+      "meaning": "al mismo tiempo"
+    },
+    "sekk": {
+      "meaning": "mochila"
+    },
+    "selger": {
+      "meaning": "vendedor"
+    },
+    "smore": {
+      "meaning": "untar, preparar (bocadillos)"
+    },
+    "sportsbutikk": {
+      "meaning": "tienda de deportes"
+    },
+    "stikke": {
+      "meaning": "meter; picar"
+    },
+    "sulten": {
+      "meaning": "hambriento, tener hambre"
+    },
+    "suppe": {
+      "meaning": "sopa"
+    },
+    "tynn": {
+      "meaning": "fino, delgado"
+    },
+    "ull": {
+      "meaning": "lana"
+    },
+    "utleier": {
+      "meaning": "casero, arrendador"
+    },
+    "vare": {
+      "meaning": "durar"
+    },
+    "veldig": {
+      "meaning": "muy"
+    },
+    "vintersko": {
+      "meaning": "zapatos de invierno"
+    },
+    "vott": {
+      "meaning": "manopla"
+    },
+    "altfor": {
+      "meaning": "demasiado"
+    },
+    "annerledes": {
+      "meaning": "diferente"
+    },
+    "bekk": {
+      "meaning": "arroyo"
+    },
+    "blabaer": {
+      "meaning": "arándano"
+    },
+    "botte": {
+      "meaning": "cubo"
+    },
+    "dekning": {
+      "meaning": "cobertura"
+    },
+    "dress": {
+      "meaning": "traje"
+    },
+    "eggerore": {
+      "meaning": "huevos revueltos"
+    },
+    "eneste": {
+      "meaning": "único"
+    },
+    "feriehus": {
+      "meaning": "casa de vacaciones"
+    },
+    "fjerde": {
+      "meaning": "cuarto"
+    },
+    "flamme": {
+      "meaning": "llama"
+    },
+    "forberede": {
+      "meaning": "preparar"
+    },
+    "forestille": {
+      "meaning": "imaginar; presentar"
+    },
+    "formell": {
+      "meaning": "formal"
+    },
+    "forvente": {
+      "meaning": "esperar (prever)"
+    },
+    "frihet": {
+      "meaning": "libertad"
+    },
+    "fugl": {
+      "meaning": "pájaro"
+    },
+    "fyre": {
+      "meaning": "encender el fuego"
+    },
+    "grusvei": {
+      "meaning": "camino de grava"
+    },
+    "hjemland": {
+      "meaning": "país de origen"
+    },
+    "hundrevis": {
+      "meaning": "cientos"
+    },
+    "hurra": {
+      "meaning": "hurra"
+    },
+    "hyttetur": {
+      "meaning": "excursión a la cabaña"
+    },
+    "ingenting": {
+      "meaning": "nada"
+    },
+    "intervju": {
+      "meaning": "entrevista"
+    },
+    "iskald": {
+      "meaning": "helado"
+    },
+    "ivrig": {
+      "meaning": "entusiasta"
+    },
+    "jeans": {
+      "meaning": "vaqueros"
+    },
+    "kant": {
+      "meaning": "borde, lado"
+    },
+    "kjede": {
+      "meaning": "aburrir (kjede seg: aburrirse)"
+    },
+    "kjole": {
+      "meaning": "vestido"
+    },
+    "klasse": {
+      "meaning": "clase; curso"
+    },
+    "korps": {
+      "meaning": "banda de música"
+    },
+    "kultur": {
+      "meaning": "cultura"
+    },
+    "laks": {
+      "meaning": "salmón"
+    },
+    "lure": {
+      "meaning": "preguntarse; engañar"
+    },
+    "makt": {
+      "meaning": "poder"
+    },
+    "militaer": {
+      "meaning": "militar"
+    },
+    "mote-verb": {
+      "meaning": "encontrar, recibir"
+    },
+    "nordover": {
+      "meaning": "hacia el norte"
+    },
+    "nynne": {
+      "meaning": "tararear"
+    },
+    "oppgang": {
+      "meaning": "escalera (del portal)"
+    },
+    "overraske": {
+      "meaning": "sorprender"
+    },
+    "parkere": {
+      "meaning": "aparcar"
+    },
+    "poeng": {
+      "meaning": "punto, sentido"
+    },
+    "rekke": {
+      "meaning": "fila"
+    },
+    "rope": {
+      "meaning": "gritar"
+    },
+    "rundstykke": {
+      "meaning": "panecillo"
+    },
+    "rokt": {
+      "meaning": "ahumado"
+    },
+    "rort": {
+      "meaning": "conmovido"
+    },
+    "samarbeid": {
+      "meaning": "colaboración"
+    },
+    "sang": {
+      "meaning": "canción"
+    },
+    "skjonne": {
+      "meaning": "entender"
+    },
+    "slags": {
+      "meaning": "tipo, especie"
+    },
+    "soldat": {
+      "meaning": "soldado"
+    },
+    "sovne": {
+      "meaning": "dormirse"
+    },
+    "speil": {
+      "meaning": "espejo"
+    },
+    "spring": {
+      "meaning": "grifo"
+    },
+    "spok": {
+      "meaning": "broma"
+    },
+    "stein": {
+      "meaning": "piedra"
+    },
+    "stykke": {
+      "meaning": "trozo; tramo"
+    },
+    "tape": {
+      "meaning": "perder"
+    },
+    "tretti": {
+      "meaning": "treinta"
+    },
+    "take": {
+      "meaning": "niebla"
+    },
+    "uenig": {
+      "meaning": "en desacuerdo"
+    },
+    "utdanning": {
+      "meaning": "formación, estudios"
+    },
+    "vel": {
+      "meaning": "supongo, ¿no?"
+    },
+    "verken": {
+      "meaning": "ni (… ni)"
+    },
+    "vakne": {
+      "meaning": "despertarse"
+    },
+    "vapen": {
+      "meaning": "arma"
+    },
+    "ove": {
+      "meaning": "practicar"
+    },
+    "aerlig": {
+      "meaning": "honesto"
+    },
+    "svaert": {
+      "meaning": "muy, sumamente"
+    },
+    "ovn": {
+      "meaning": "estufa, horno"
     }
   }
 }

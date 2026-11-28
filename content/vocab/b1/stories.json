@@ -1,0 +1,573 @@
+{
+  "$schema": "../../schema/vocab-deck.schema.json",
+  "level": "B1",
+  "topic": "stories",
+  "title": "Ord fra fortellingene",
+  "review": "pending",
+  "cards": [
+    {
+      "id": "altfor",
+      "nb": "altfor",
+      "pos": "adverb",
+      "forms": ["altfor"],
+      "example": "Hun følte seg altfor pyntet."
+    },
+    {
+      "id": "annerledes",
+      "nb": "annerledes",
+      "pos": "adjective",
+      "forms": ["annerledes"],
+      "example": "Intervjuet var annerledes enn hun trodde."
+    },
+    {
+      "id": "bekk",
+      "nb": "bekk",
+      "pos": "noun",
+      "gender": "en",
+      "forms": ["bekk", "bekken", "bekker", "bekkene"],
+      "example": "De hentet vann i bekken."
+    },
+    {
+      "id": "blabaer",
+      "nb": "blåbær",
+      "pos": "noun",
+      "gender": "et",
+      "forms": ["blåbær", "blåbæra", "blåbæret", "blåbærene"],
+      "example": "Vi plukket blåbær i skogen."
+    },
+    {
+      "id": "botte",
+      "nb": "bøtte",
+      "pos": "noun",
+      "gender": "ei",
+      "forms": ["bøtte", "bøtta", "bøtten", "bøtter", "bøttene"],
+      "example": "Vannet hentet de i bøtter."
+    },
+    {
+      "id": "dekning",
+      "nb": "dekning",
+      "pos": "noun",
+      "gender": "ei",
+      "forms": ["dekning", "dekninga", "dekningen", "dekninger", "dekningene"],
+      "example": "Mobilen hadde ikke dekning."
+    },
+    {
+      "id": "dress",
+      "nb": "dress",
+      "pos": "noun",
+      "gender": "en",
+      "forms": ["dress", "dressen", "dresser", "dressene"],
+      "example": "Han kom i dress til intervjuet."
+    },
+    {
+      "id": "eggerore",
+      "nb": "eggerøre",
+      "pos": "noun",
+      "gender": "ei",
+      "forms": ["eggerøre", "eggerøra", "eggerøren", "eggerører", "eggerørene"],
+      "example": "Vi spiste eggerøre til frokost."
+    },
+    {
+      "id": "eneste",
+      "nb": "eneste",
+      "pos": "adjective",
+      "forms": ["eneste"],
+      "example": "Han tenkte ikke på jobben én eneste gang."
+    },
+    {
+      "id": "feriehus",
+      "nb": "feriehus",
+      "pos": "noun",
+      "gender": "et",
+      "forms": ["feriehus", "feriehusa", "feriehuset", "feriehusene"],
+      "example": "De leide et feriehus i Spania."
+    },
+    {
+      "id": "fjerde",
+      "nb": "fjerde",
+      "pos": "number",
+      "forms": ["fjerde"],
+      "example": "Hun gikk i fjerde rekke."
+    },
+    {
+      "id": "flamme",
+      "nb": "flamme",
+      "pos": "noun",
+      "gender": "en",
+      "forms": ["flamme", "flammen", "flammer", "flammene"],
+      "example": "Han så på flammene i ovnen."
+    },
+    {
+      "id": "forberede",
+      "nb": "forberede",
+      "pos": "verb",
+      "forms": ["forberede", "forberedt", "forbereder", "forberedte"],
+      "example": "Hun forberedte seg godt til intervjuet."
+    },
+    {
+      "id": "forestille",
+      "nb": "forestille",
+      "pos": "verb",
+      "forms": ["forestille", "forestilt", "forestilte", "forestiller"],
+      "example": "Hytta var mindre enn han hadde forestilt seg."
+    },
+    {
+      "id": "formell",
+      "nb": "formell",
+      "pos": "adjective",
+      "forms": ["formell", "formelt", "formelle"],
+      "example": "Intervjuet var ikke så formelt."
+    },
+    {
+      "id": "forvente",
+      "nb": "forvente",
+      "pos": "verb",
+      "forms": ["forvente", "forventa", "forventer", "forventet"],
+      "example": "Det var annerledes enn hun hadde forventet."
+    },
+    {
+      "id": "frihet",
+      "nb": "frihet",
+      "pos": "noun",
+      "gender": "ei",
+      "forms": ["frihet", "friheta", "friheten", "friheter", "frihetene"],
+      "example": "17. mai feirer vi friheten."
+    },
+    {
+      "id": "fugl",
+      "nb": "fugl",
+      "pos": "noun",
+      "gender": "en",
+      "forms": ["fugl", "fuglen", "fugler", "fuglene"],
+      "example": "Fuglene synger om morgenen."
+    },
+    {
+      "id": "fyre",
+      "nb": "fyre",
+      "pos": "verb",
+      "forms": ["fyre", "fyrt", "fyrer", "fyrte"],
+      "example": "Hun fyrte i ovnen."
+    },
+    {
+      "id": "grusvei",
+      "nb": "grusvei",
+      "pos": "noun",
+      "gender": "en",
+      "forms": ["grusvei", "grusveien", "grusveier", "grusveiene"],
+      "example": "De parkerte ved en grusvei."
+    },
+    {
+      "id": "hjemland",
+      "nb": "hjemland",
+      "pos": "noun",
+      "gender": "et",
+      "forms": ["hjemland", "hjemlanda", "hjemlandet", "hjemlandene"],
+      "example": "Hun savner hjemlandet sitt."
+    },
+    {
+      "id": "hundrevis",
+      "nb": "hundrevis",
+      "pos": "adverb",
+      "forms": ["hundrevis"],
+      "example": "Det kom hundrevis av barn."
+    },
+    {
+      "id": "hurra",
+      "nb": "hurra",
+      "pos": "interjection",
+      "forms": ["hurra"],
+      "example": "Alle ropte «Hurra!»."
+    },
+    {
+      "id": "hyttetur",
+      "nb": "hyttetur",
+      "pos": "noun",
+      "gender": "en",
+      "forms": ["hyttetur", "hytteturen", "hytteturer", "hytteturene"],
+      "example": "Vi skal på hyttetur i helgen."
+    },
+    {
+      "id": "ingenting",
+      "nb": "ingenting",
+      "pos": "pronoun",
+      "forms": ["ingenting"],
+      "example": "Det var ingenting å gjøre."
+    },
+    {
+      "id": "intervju",
+      "nb": "intervju",
+      "pos": "noun",
+      "gender": "et",
+      "forms": ["intervju", "intervjua", "intervjuer", "intervjuet", "intervjuene"],
+      "example": "Hun ble invitert til intervju."
+    },
+    {
+      "id": "iskald",
+      "nb": "iskald",
+      "pos": "adjective",
+      "forms": ["iskald", "iskalde", "iskaldt"],
+      "example": "Vannet var iskaldt."
+    },
+    {
+      "id": "ivrig",
+      "nb": "ivrig",
+      "pos": "adjective",
+      "forms": ["ivrig", "ivrige", "ivrigst", "ivrigere", "ivrigste"],
+      "example": "Hun vinket ivrig."
+    },
+    {
+      "id": "jeans",
+      "nb": "jeans",
+      "pos": "noun",
+      "gender": "en",
+      "forms": ["jeans", "jeansen", "jeansene"],
+      "example": "Han gikk i jeans på jobben."
+    },
+    {
+      "id": "kant",
+      "nb": "kant",
+      "pos": "noun",
+      "gender": "en",
+      "forms": ["kant", "kanta", "kanten", "kanter", "kantet", "kantene"],
+      "example": "Det var skog på alle kanter."
+    },
+    {
+      "id": "kjede",
+      "nb": "kjede",
+      "pos": "verb",
+      "forms": ["kjede", "kjeda", "kjeder", "kjedet"],
+      "example": "Jeg kjedet meg den første kvelden."
+    },
+    {
+      "id": "kjole",
+      "nb": "kjole",
+      "pos": "noun",
+      "gender": "en",
+      "forms": ["kjole", "kjolen", "kjoler", "kjolene"],
+      "example": "Hun hadde på seg en fin kjole."
+    },
+    {
+      "id": "klasse",
+      "nb": "klasse",
+      "pos": "noun",
+      "gender": "ei",
+      "forms": ["klasse", "klassa", "klassen", "klasser", "klassene"],
+      "example": "Datteren går i første klasse."
+    },
+    {
+      "id": "korps",
+      "nb": "korps",
+      "pos": "noun",
+      "gender": "et",
+      "forms": ["korps", "korpsa", "korpset", "korpsene"],
+      "example": "Korpset spiller i barnetoget."
+    },
+    {
+      "id": "kultur",
+      "nb": "kultur",
+      "pos": "noun",
+      "gender": "en",
+      "forms": ["kultur", "kulturen", "kulturer", "kulturene"],
+      "example": "Arbeidskulturen er flat."
+    },
+    {
+      "id": "laks",
+      "nb": "laks",
+      "pos": "noun",
+      "gender": "en",
+      "forms": ["laks", "laksen", "lakser", "laksene"],
+      "example": "Røkt laks er godt til frokost."
+    },
+    {
+      "id": "lure",
+      "nb": "lure",
+      "pos": "verb",
+      "forms": ["lure", "lura", "lurt", "lurer", "luret", "lurte"],
+      "example": "Han lurte på om det var en spøk."
+    },
+    {
+      "id": "makt",
+      "nb": "makt",
+      "pos": "noun",
+      "gender": "ei",
+      "forms": ["makt", "makta", "makten", "makter", "maktene"],
+      "example": "Dagen handler ikke om makt."
+    },
+    {
+      "id": "militaer",
+      "nb": "militær",
+      "pos": "adjective",
+      "forms": ["militær", "militære", "militært"],
+      "example": "Han ventet seg noe militært."
+    },
+    {
+      "id": "mote-verb",
+      "nb": "møte",
+      "pos": "verb",
+      "forms": ["møte", "møtt", "møter", "møtte"],
+      "example": "Hun ble møtt av sjefen."
+    },
+    {
+      "id": "nordover",
+      "nb": "nordover",
+      "pos": "adverb",
+      "forms": ["nordover"],
+      "example": "De kjørte nordover fra Oslo."
+    },
+    {
+      "id": "nynne",
+      "nb": "nynne",
+      "pos": "verb",
+      "forms": ["nynne", "nynna", "nynner", "nynnet"],
+      "example": "Han nynnet med på sangen."
+    },
+    {
+      "id": "oppgang",
+      "nb": "oppgang",
+      "pos": "noun",
+      "gender": "en",
+      "forms": ["oppgang", "oppgangen", "oppganger", "oppgangene"],
+      "example": "Naboene i oppgangen er hyggelige."
+    },
+    {
+      "id": "overraske",
+      "nb": "overraske",
+      "pos": "verb",
+      "forms": ["overraske", "overraska", "overrasker", "overrasket"],
+      "example": "Han ble overrasket over hvor rørt han ble."
+    },
+    {
+      "id": "parkere",
+      "nb": "parkere",
+      "pos": "verb",
+      "forms": ["parkere", "parkert", "parkerer", "parkerte"],
+      "example": "Vi parkerte ved veien."
+    },
+    {
+      "id": "poeng",
+      "nb": "poeng",
+      "pos": "noun",
+      "gender": "et",
+      "forms": ["poeng", "poenga", "poenger", "poenget", "poengene"],
+      "example": "Det er hele poenget."
+    },
+    {
+      "id": "rekke",
+      "nb": "rekke",
+      "pos": "noun",
+      "gender": "ei",
+      "forms": ["rekke", "rekka", "rekken", "rekker", "rekkene"],
+      "example": "Hun gikk i fjerde rekke."
+    },
+    {
+      "id": "rope",
+      "nb": "rope",
+      "pos": "verb",
+      "forms": ["rope", "ropt", "roper", "ropte"],
+      "example": "Barna ropte «Hurra!»."
+    },
+    {
+      "id": "rundstykke",
+      "nb": "rundstykke",
+      "pos": "noun",
+      "gender": "et",
+      "forms": ["rundstykke", "rundstykka", "rundstykker", "rundstykket", "rundstykkene"],
+      "example": "Vi kjøpte rundstykker til frokost."
+    },
+    {
+      "id": "rokt",
+      "nb": "røkt",
+      "pos": "adjective",
+      "forms": ["røkt"],
+      "example": "Røkt laks er vanlig på 17. mai."
+    },
+    {
+      "id": "rort",
+      "nb": "rørt",
+      "pos": "adjective",
+      "forms": ["rørt", "rørte"],
+      "example": "Han ble rørt av barnetoget."
+    },
+    {
+      "id": "samarbeid",
+      "nb": "samarbeid",
+      "pos": "noun",
+      "gender": "et",
+      "forms": ["samarbeid", "samarbeida", "samarbeider", "samarbeidet", "samarbeidene"],
+      "example": "Samarbeid er viktig i teamet."
+    },
+    {
+      "id": "sang",
+      "nb": "sang",
+      "pos": "noun",
+      "gender": "en",
+      "forms": ["sang", "sangen", "sanger", "sangene"],
+      "example": "Barna øvde på sanger."
+    },
+    {
+      "id": "skjonne",
+      "nb": "skjønne",
+      "pos": "verb",
+      "forms": ["skjønne", "skjønt", "skjønte", "skjønner"],
+      "example": "Jeg skjønner ikke hva du mener."
+    },
+    {
+      "id": "slags",
+      "nb": "slags",
+      "pos": "noun",
+      "gender": "en",
+      "forms": ["slags"],
+      "example": "En hytte er et slags feriehus."
+    },
+    {
+      "id": "soldat",
+      "nb": "soldat",
+      "pos": "noun",
+      "gender": "en",
+      "forms": ["soldat", "soldaten", "soldater", "soldatene"],
+      "example": "Det var ingen soldater i toget."
+    },
+    {
+      "id": "sovne",
+      "nb": "sovne",
+      "pos": "verb",
+      "forms": ["sovne", "sovna", "sovner", "sovnet"],
+      "example": "Hun sovnet på sofaen."
+    },
+    {
+      "id": "speil",
+      "nb": "speil",
+      "pos": "noun",
+      "gender": "et",
+      "forms": ["speil", "speila", "speilet", "speilene"],
+      "example": "Hun øvde foran speilet."
+    },
+    {
+      "id": "spring",
+      "nb": "spring",
+      "pos": "noun",
+      "gender": "en",
+      "forms": ["spring", "springen", "springer", "springene"],
+      "example": "Det var ikke vann i springen."
+    },
+    {
+      "id": "spok",
+      "nb": "spøk",
+      "pos": "noun",
+      "gender": "en",
+      "forms": ["spøk", "spøken", "spøker", "spøkene"],
+      "example": "Er dette en spøk?"
+    },
+    {
+      "id": "stein",
+      "nb": "stein",
+      "pos": "noun",
+      "gender": "en",
+      "forms": ["stein", "steinen", "steiner", "steinene"],
+      "example": "De satt på en stein ved vannet."
+    },
+    {
+      "id": "stykke",
+      "nb": "stykke",
+      "pos": "noun",
+      "gender": "et",
+      "forms": ["stykke", "stykka", "stykker", "stykket", "stykkene"],
+      "example": "De gikk det siste stykket."
+    },
+    {
+      "id": "tape",
+      "nb": "tape",
+      "pos": "verb",
+      "forms": ["tape", "tapt", "taper", "tapte"],
+      "example": "Han tapte hver gang."
+    },
+    {
+      "id": "tretti",
+      "nb": "tretti",
+      "pos": "number",
+      "forms": ["tretti"],
+      "example": "Hun søkte på over tretti stillinger."
+    },
+    {
+      "id": "take",
+      "nb": "tåke",
+      "pos": "noun",
+      "gender": "ei",
+      "forms": ["tåke", "tåka", "tåken", "tåker", "tåkene"],
+      "example": "Tåka lå over vannet."
+    },
+    {
+      "id": "uenig",
+      "nb": "uenig",
+      "pos": "adjective",
+      "forms": ["uenig", "uenige"],
+      "example": "Hva gjør du når du er uenig med sjefen?"
+    },
+    {
+      "id": "utdanning",
+      "nb": "utdanning",
+      "pos": "noun",
+      "gender": "ei",
+      "forms": ["utdanning", "utdanninga", "utdanningen", "utdanninger", "utdanningene"],
+      "example": "Hva slags utdanning har du?"
+    },
+    {
+      "id": "vel",
+      "nb": "vel",
+      "pos": "adverb",
+      "forms": ["vel"],
+      "example": "Det handler vel om å slappe av."
+    },
+    {
+      "id": "verken",
+      "nb": "verken",
+      "pos": "conjunction",
+      "forms": ["verken"],
+      "example": "Det var verken strøm eller vann."
+    },
+    {
+      "id": "vakne",
+      "nb": "våkne",
+      "pos": "verb",
+      "forms": ["våkne", "våkna", "våkner", "våknet"],
+      "example": "Han våknet tidlig."
+    },
+    {
+      "id": "vapen",
+      "nb": "våpen",
+      "pos": "noun",
+      "gender": "et",
+      "forms": ["våpen", "våpna", "våpenet", "våpnene"],
+      "example": "Det var ingen våpen i toget."
+    },
+    {
+      "id": "ove",
+      "nb": "øve",
+      "pos": "verb",
+      "forms": ["øve", "øvd", "øvde", "øver", "øvet"],
+      "example": "Hun øvde på sanger i flere uker."
+    },
+    {
+      "id": "aerlig",
+      "nb": "ærlig",
+      "pos": "adjective",
+      "forms": ["ærlig", "ærlige", "ærligst", "ærligere", "ærligste"],
+      "example": "Vi likte at du var ærlig."
+    },
+    {
+      "id": "svaert",
+      "nb": "svært",
+      "pos": "adverb",
+      "forms": ["svært"],
+      "example": "Det var svært kaldt i går."
+    },
+    {
+      "id": "ovn",
+      "nb": "ovn",
+      "pos": "noun",
+      "gender": "en",
+      "forms": ["ovn", "ovnen", "ovner", "ovnene"],
+      "example": "Hun fyrte i ovnen."
+    }
+  ]
+}

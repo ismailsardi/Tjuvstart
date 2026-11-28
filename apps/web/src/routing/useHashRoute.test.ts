@@ -9,6 +9,20 @@ describe('parseRoute', () => {
     });
   });
 
+  it('parses story routes', () => {
+    expect(parseRoute('#/stories')).toEqual({ name: 'stories' });
+    expect(parseRoute('#/story/story-ingen-melk')).toEqual({
+      name: 'story',
+      storyId: 'story-ingen-melk',
+    });
+    expect(parseRoute('#/story/story-ingen-melk/questions')).toEqual({
+      name: 'story-questions',
+      storyId: 'story-ingen-melk',
+    });
+    // Only story ids: a lesson id is not a story.
+    expect(parseRoute('#/story/a2-dentist')).toEqual({ name: 'home' });
+  });
+
   it('parses shadowing routes', () => {
     expect(parseRoute('#/shadow/a2-first-day-at-work')).toEqual({
       name: 'shadow',
