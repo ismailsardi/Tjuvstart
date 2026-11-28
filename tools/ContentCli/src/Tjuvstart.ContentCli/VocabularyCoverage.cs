@@ -9,7 +9,7 @@ public sealed record LevelVocabulary(string Level, int Cards, int LessonWords, I
 }
 
 /// <summary>
-/// Compares the words used in lesson texts with the word cards. A lesson word is covered when any
+/// Compares the words used in lesson texts and stories with the word cards. A lesson word is covered when any
 /// card lists it as a form, at any level; names and other exceptions come from <c>vocab/ignore.json</c>.
 /// </summary>
 public static partial class VocabularyCoverage
@@ -17,7 +17,7 @@ public static partial class VocabularyCoverage
     public static IReadOnlyList<LevelVocabulary> Build(ContentSet content)
     {
         var known = content.Cards.SelectMany(c => c.Forms).ToHashSet(StringComparer.Ordinal);
-        var levels = content.Lessons.Select(l => l.Level)
+        var levels = content.Readings.Select(l => l.Level)
             .Concat(content.Cards.Select(c => c.Level))
             .Distinct()
             .Order(StringComparer.Ordinal);
@@ -25,7 +25,7 @@ public static partial class VocabularyCoverage
         return levels
             .Select(level =>
             {
-                var words = content.Lessons
+                var words = content.Readings
                     .Where(l => l.Level == level && l.Text is not null)
                     .SelectMany(l => Tokens(l.Text!))
                     .Where(w => !content.IgnoredWords.Contains(w))
@@ -44,7 +44,7 @@ public static partial class VocabularyCoverage
         var sb = new StringBuilder();
         sb.AppendLine("## Vocabulary coverage");
         sb.AppendLine();
-        sb.AppendLine("| Level | Cards | Lesson words with a card | Missing |");
+        sb.AppendLine("| Level | Cards | Lesson and story words with a card | Missing |");
         sb.AppendLine("| --- | ---: | ---: | --- |");
         foreach (var row in rows)
         {

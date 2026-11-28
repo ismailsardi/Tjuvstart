@@ -38,7 +38,7 @@ switch (command)
             Console.Error.WriteLine($"{issue.File}: {issue.Message}");
         }
         Console.WriteLine(issues.Count == 0
-            ? $"Content is valid: {Plural(content.Descriptors.Count, "descriptor")}, {Plural(content.Lessons.Count, "lesson")}, {Plural(content.Lessons.Sum(l => l.Items.Count), "item")}, {Plural(content.Cards.Count, "word card")}, {Plural(content.Packs.Count, "language pack")}."
+            ? $"Content is valid: {Plural(content.Descriptors.Count, "descriptor")}, {Plural(content.Lessons.Count, "lesson")}, {Plural(content.Stories.Count, "story")}, {Plural(content.Readings.Sum(l => l.Items.Count), "item")}, {Plural(content.Cards.Count, "word card")}, {Plural(content.Packs.Count, "language pack")}."
             : $"Found {issues.Count} problem(s).");
         return issues.Count == 0 ? 0 : 1;
 
@@ -84,7 +84,9 @@ switch (command)
         return 2;
 }
 
-static string Plural(int count, string noun) => count == 1 ? $"1 {noun}" : $"{count} {noun}s";
+static string Plural(int count, string noun) => count == 1
+    ? $"1 {noun}"
+    : noun.EndsWith('y') ? $"{count} {noun[..^1]}ies" : $"{count} {noun}s";
 
 static CliOptions? ParseOptions(string[] rest)
 {

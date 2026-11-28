@@ -1,7 +1,7 @@
 namespace Tjuvstart.ContentCli;
 
 /// <summary>
-/// Cross-file checks on loaded content: unique ids, known descriptor references, items whose
+/// Cross-file checks on loaded content (lessons and stories alike): unique ids, known descriptor references, items whose
 /// skill and level agree with their descriptors, language packs that point at real items,
 /// and word cards that have a meaning in every pack.
 /// </summary>
@@ -27,11 +27,16 @@ public static class ContentValidator
         var lessonIds = new Dictionary<string, string>(StringComparer.Ordinal);
         var itemIds = new Dictionary<string, string>(StringComparer.Ordinal);
 
-        foreach (var lesson in content.Lessons)
+        var storyIds = new Dictionary<string, string>(StringComparer.Ordinal);
+
+        foreach (var lesson in content.Readings)
         {
-            if (!lessonIds.TryAdd(lesson.Id, lesson.File))
+            var isStory = content.Stories.Contains(lesson);
+            var ids = isStory ? storyIds : lessonIds;
+            if (!ids.TryAdd(lesson.Id, lesson.File))
             {
-                issues.Add(new ValidationIssue(lesson.File, $"Duplicate lesson id '{lesson.Id}' (first defined in {lessonIds[lesson.Id]})."));
+                var kind = isStory ? "story" : "lesson";
+                issues.Add(new ValidationIssue(lesson.File, $"Duplicate {kind} id '{lesson.Id}' (first defined in {ids[lesson.Id]})."));
             }
 
             foreach (var item in lesson.Items)

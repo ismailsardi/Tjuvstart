@@ -86,6 +86,15 @@ public sealed record ContentSet(
     /// <summary>The frequency-ranked core word list (<c>vocab/core-list.tsv</c>), if present.</summary>
     public IReadOnlyList<CoreWord> CoreList { get; init; } = [];
 
+    /// <summary>
+    /// Graded stories (<c>stories/&lt;level&gt;/*.json</c>), loaded as lessons: the paragraphs
+    /// become the text and the questions the items, so the same checks apply to both.
+    /// </summary>
+    public IReadOnlyList<Lesson> Stories { get; init; } = [];
+
+    /// <summary>Lessons and stories together: everything with a text and items.</summary>
+    public IEnumerable<Lesson> Readings => Lessons.Concat(Stories);
+
     /// <summary>Lesson-text words that need no card, such as names.</summary>
     public IReadOnlySet<string> IgnoredWords { get; init; } = new HashSet<string>();
 }

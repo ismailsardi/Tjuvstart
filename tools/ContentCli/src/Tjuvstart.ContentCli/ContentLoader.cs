@@ -4,7 +4,8 @@ using Json.Schema;
 namespace Tjuvstart.ContentCli;
 
 /// <summary>
-/// Loads <c>descriptors.json</c> and every lesson under <c>lessons/</c>, checking each file
+/// Loads <c>descriptors.json</c>, every lesson under <c>lessons/</c> and every story under
+/// <c>stories/</c>, along with the packs, decks and tracks, checking each file
 /// against its JSON Schema in <c>schema/</c>. Files that fail parsing or schema checks are
 /// reported and left out of the returned model.
 /// </summary>
@@ -12,6 +13,7 @@ public static class ContentLoader
 {
     public const string DescriptorsFile = "descriptors.json";
     public const string LessonsFolder = "lessons";
+    public const string StoriesFolder = "stories";
     public const string SchemaFolder = "schema";
     public const string PacksFolder = "l1";
     public const string PackFileName = "pack.json";
@@ -38,6 +40,7 @@ public static class ContentLoader
         var deckSchema = LoadSchema(contentRoot, "vocab-deck.schema.json", issues);
         var tracksSchema = LoadSchema(contentRoot, "tracks.schema.json", issues);
         var alphabetSchema = LoadSchema(contentRoot, "alphabet.schema.json", issues);
+        var storySchema = LoadSchema(contentRoot, "story.schema.json", issues);
 
         var descriptors = new List<Descriptor>();
         var descriptorsPath = Path.Combine(contentRoot, DescriptorsFile);
@@ -77,10 +80,12 @@ public static class ContentLoader
                         .Select(i => new LessonItem(i.Id, i.Skill, i.Level, i.Descriptors, i.Audio))
                         .ToList();
                     lessons.Add(new Lesson(raw.Id, raw.Level, raw.Title, relative, items, raw.Text, raw.Review ?? Lesson.Pending));
-                    CheckItemAnswers(relative, lessonDoc.RootElement, issues);
+                    CheckItemAnswers(relative, lessonDoc.RootElement.GetProperty("items"), issues);
                 }
             }
         }
+
+        var stories = LoadStories(contentRoot, storySchema, issues);
 
         var packs = new List<LanguagePack>();
         var packsRoot = Path.Combine(contentRoot, PacksFolder);
@@ -157,7 +162,58 @@ public static class ContentLoader
             IgnoredWords = ignored,
             Tracks = tracks,
             Alphabet = alphabet,
+            Stories = stories,
         };
+    }
+
+    /// <summary>
+    /// Loads <c>stories/&lt;level&gt;/*.json</c> as lessons whose text is the paragraphs, one per
+    /// line, and whose items are the questions. A story's folder and questions must match its level.
+    /// </summary>
+    private static List<Lesson> LoadStories(string contentRoot, JsonSchema? storySchema, List<ValidationIssue> issues)
+    {
+        var stories = new List<Lesson>();
+        var storiesRoot = Path.Combine(contentRoot, StoriesFolder);
+        if (!Directory.Exists(storiesRoot))
+        {
+            return stories;
+        }
+
+        var files = Directory
+            .EnumerateFiles(storiesRoot, "*.json", SearchOption.AllDirectories)
+            .Order(StringComparer.Ordinal);
+        foreach (var path in files)
+        {
+            if (ReadChecked(contentRoot, path, storySchema, issues) is not { } storyDoc)
+            {
+                continue;
+            }
+
+            using (storyDoc)
+            {
+                var raw = storyDoc.RootElement.Deserialize<StoryFile>(JsonOptions)!;
+                var relative = Relative(contentRoot, path);
+                var folder = Path.GetFileName(Path.GetDirectoryName(path))!;
+                if (!string.Equals(folder, raw.Level, StringComparison.OrdinalIgnoreCase))
+                {
+                    issues.Add(new ValidationIssue(relative, $"Story level {raw.Level} does not match folder '{folder}'."));
+                }
+
+                foreach (var question in raw.Questions.Where(q => q.Level != raw.Level))
+                {
+                    issues.Add(new ValidationIssue(relative, $"Question '{question.Id}' is level {question.Level} but the story is {raw.Level}."));
+                }
+
+                var items = raw.Questions
+                    .Select(q => new LessonItem(q.Id, q.Skill, q.Level, q.Descriptors))
+                    .ToList();
+                stories.Add(new Lesson(
+                    raw.Id, raw.Level, raw.Title, relative, items, string.Join("\n", raw.Paragraphs), raw.Review));
+                CheckItemAnswers(relative, storyDoc.RootElement.GetProperty("questions"), issues);
+            }
+        }
+
+        return stories;
     }
 
     /// <summary>Loads decks from <c>vocab/&lt;level&gt;/*.json</c> and the optional ignore list.</summary>
@@ -305,9 +361,9 @@ public static class ContentLoader
     }
 
     /// <summary>Checks answer keys that the schema cannot express.</summary>
-    private static void CheckItemAnswers(string file, JsonElement lesson, List<ValidationIssue> issues)
+    private static void CheckItemAnswers(string file, JsonElement items, List<ValidationIssue> issues)
     {
-        foreach (var item in lesson.GetProperty("items").EnumerateArray())
+        foreach (var item in items.EnumerateArray())
         {
             var id = item.GetProperty("id").GetString();
             switch (item.GetProperty("type").GetString())
@@ -345,6 +401,9 @@ public static class ContentLoader
     private sealed record ItemFile(string Id, string Skill, string Level, List<string> Descriptors, string? Audio);
 
     private sealed record LessonFile(string Id, string Level, string Title, List<ItemFile> Items, string? Text, string? Review);
+
+    private sealed record StoryFile(
+        string Id, string Level, string Title, List<string> Paragraphs, List<ItemFile> Questions, string Review);
 
     private sealed record WordFile(List<string> Forms);
 
