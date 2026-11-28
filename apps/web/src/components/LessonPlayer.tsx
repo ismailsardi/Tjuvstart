@@ -44,6 +44,15 @@ interface Props {
    * nothing is marked completed, and there is no shadowing link.
    */
   ephemeral?: boolean;
+  /** The end screen's main button. Back to Today by default. */
+  doneLink?: { href: string; label: string };
+  /** Whether the text can be shadowed. Lesson texts can; a story has no shadowing page. */
+  canShadow?: boolean;
+  /**
+   * Keep the text one tap away even for reading questions, as after a story the learner has
+   * just read: a long text would push every question below the fold.
+   */
+  foldText?: boolean;
 }
 
 export function LessonPlayer({
@@ -53,6 +62,9 @@ export function LessonPlayer({
   onFinish,
   ephemeral = false,
   closeHref = homeHref,
+  doneLink,
+  canShadow = !ephemeral,
+  foldText = false,
 }: Props) {
   const { t } = useI18n();
   const [index, setIndex] = useState(0);
@@ -112,10 +124,10 @@ export function LessonPlayer({
           )
         }
       >
-        <a className="button" href={homeHref}>
-          {t('backHome')}
+        <a className="button" href={doneLink?.href ?? homeHref}>
+          {doneLink?.label ?? t('backHome')}
         </a>
-        {lesson.text && <a href={shadowHref(lesson.id)}>{t('shadowText')}</a>}
+        {lesson.text && canShadow && <a href={shadowHref(lesson.id)}>{t('shadowText')}</a>}
       </SessionResult>
     );
   }
@@ -123,7 +135,7 @@ export function LessonPlayer({
   const note = firstNote(packs, (pack) => pack.itemNotes?.[item.id]);
   // Reading questions need the text in view. Other exercises keep it one tap away, so the
   // question and answers are not pushed below the fold by a text they do not ask about.
-  const textInView = practice || item.skill === 'reading';
+  const textInView = !foldText && (practice || item.skill === 'reading');
   // Listening exercises are about what the learner hears. The lesson text often holds the
   // very sentence they are asked to write down, so it is not offered at all; the transcript
   // comes with the feedback instead.
@@ -181,7 +193,7 @@ export function LessonPlayer({
             segments={segments}
             lessonId={textLessonId}
             document={textLesson?.document}
-            canShadow={!ephemeral}
+            canShadow={canShadow}
             level={textLesson?.level ?? lesson.level}
           />
         </div>
@@ -196,7 +208,7 @@ export function LessonPlayer({
               segments={segments}
               lessonId={textLessonId}
               document={textLesson?.document}
-              canShadow={!ephemeral}
+              canShadow={canShadow}
               level={textLesson?.level ?? lesson.level}
             />
           </details>

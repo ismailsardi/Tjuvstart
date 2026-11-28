@@ -389,4 +389,20 @@ export const es: Record<StringKey, string> = {
   reminderStart2: 'Poco y a menudo es lo que funciona. La práctica de hoy está lista.',
   reminderLast:
     'Este es el último recordatorio por ahora. {name} estará aquí cuando quieras retomar el noruego.',
+  navStories: 'Historias',
+  stories: 'Historias',
+  storiesIntro:
+    'Historias cortas escritas para cada nivel, sobre la vida diaria en Noruega. Toca una palabra para ver qué significa.',
+  storyLength: '{words} palabras · {minutes} min',
+  storyRead: 'Leer',
+  storyTapHint: 'Toca una palabra para ver qué significa.',
+  storyQuestions: 'Responder {n} preguntas',
+  storyQuestionsIntro:
+    '¿Has terminado de leer? Unas preguntas comprueban lo que has entendido, y las palabras nuevas pasan a tus tarjetas de vocabulario.',
+  storyAddWord: 'Añadir a mis palabras',
+  storyWordAdded: 'En tus tarjetas de vocabulario',
+  storyCloseWord: 'Cerrar',
+  allStories: 'Todas las historias',
+  storyNotFound: 'Historia no encontrada.',
+  storyListen: 'Escuchar la historia',
 };

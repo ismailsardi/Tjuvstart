@@ -199,7 +199,7 @@ button.secondary,
 
 .tabbar ul {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  grid-template-columns: repeat(5, 1fr);
   max-width: 40rem;
   margin: 0 auto;
   padding: 0;
@@ -3083,5 +3083,161 @@ button.danger:not(.link) {
 
   .session.has-text > .feedback {
     grid-column: 2;
+  }
+}
+
+/* Stories */
+
+.story-next {
+  margin: 1.25rem 0 0.5rem;
+}
+
+.level-heading {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+.story h1 {
+  margin-top: 0.4rem;
+}
+
+.story.has-gloss {
+  /* Room to scroll the last lines out from under the meaning sheet. */
+  padding-bottom: 12rem;
+}
+
+.story-text {
+  padding: 1.15rem 1.25rem;
+  border-radius: var(--radius);
+  background: var(--surface);
+  border: 1px solid var(--border);
+  font-size: 1.1rem;
+  line-height: 1.75;
+}
+
+.story-text p {
+  margin: 0 0 0.9rem;
+}
+
+.story-text p:last-child {
+  margin-bottom: 0;
+}
+
+/* Words read as plain text; only hover, focus and the chosen word show they can be pressed. */
+button.story-word {
+  display: inline;
+  min-height: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-radius: var(--radius-sm);
+  background: none;
+  color: inherit;
+  font: inherit;
+  line-height: inherit;
+  text-align: inherit;
+  transition: none;
+}
+
+button.story-word:active {
+  transform: none;
+}
+
+@media (hover: hover) {
+  button.story-word:hover {
+    text-decoration: underline;
+    text-decoration-color: var(--muted);
+    text-underline-offset: 0.2em;
+  }
+}
+
+button.story-word[aria-pressed='true'] {
+  background: var(--accent-soft);
+  color: var(--accent);
+  box-shadow: 0 0 0 0.15em var(--accent-soft);
+}
+
+.gloss {
+  position: fixed;
+  z-index: 11;
+  inset: auto 1rem calc(var(--tabbar-height) + env(safe-area-inset-bottom) + 0.75rem);
+  max-width: 38rem;
+  margin: 0 auto;
+  padding: 0.9rem 1.15rem 1rem;
+  border-radius: var(--radius);
+  border: 1px solid var(--border);
+  background: var(--surface);
+  box-shadow: var(--shadow);
+  animation: sheet-up 180ms ease-out;
+}
+
+.gloss-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.gloss-word {
+  margin: 0;
+  font-size: 1.25rem;
+  font-weight: 700;
+}
+
+.gloss ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.gloss li + li {
+  margin-top: 0.4rem;
+  padding-top: 0.4rem;
+  border-top: 1px solid var(--border);
+}
+
+.gloss li p {
+  margin: 0.25rem 0;
+}
+
+.gloss-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.25rem 1.25rem;
+}
+
+.gloss button.link {
+  min-height: 2.75rem;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.story-end {
+  display: grid;
+  gap: 0.75rem;
+  margin-top: 2rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--border);
+}
+
+.story-end p {
+  margin: 0;
+}
+
+@media (width >= 48rem) {
+  .gloss {
+    bottom: 1.5rem;
+  }
+
+  .story-end .button {
+    justify-self: start;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .gloss {
+    animation: none;
   }
 }
