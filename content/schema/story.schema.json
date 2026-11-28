@@ -1,0 +1,113 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/ismailsardi/Tjuvstart/content/schema/story.schema.json",
+  "title": "Story",
+  "description": "A short original story written for one level, read for pleasure, with a few questions at the end.",
+  "type": "object",
+  "required": ["id", "level", "title", "teaser", "review", "paragraphs", "questions"],
+  "additionalProperties": false,
+  "properties": {
+    "$schema": {
+      "type": "string"
+    },
+    "id": {
+      "description": "Starts with 'story-', so progress on a story never collides with a lesson id.",
+      "type": "string",
+      "pattern": "^story-[a-z0-9]+(-[a-z0-9]+)*$"
+    },
+    "level": {
+      "enum": ["A1", "A2", "B1", "B2"]
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1
+    },
+    "teaser": {
+      "description": "One Norwegian sentence for the story list, no harder than the story itself.",
+      "type": "string",
+      "minLength": 1
+    },
+    "review": {
+      "description": "Native-speaker review status. New and changed stories start as pending; only approved stories ship to the app stores.",
+      "enum": ["pending", "approved"]
+    },
+    "paragraphs": {
+      "description": "The story, one paragraph or line of dialogue per entry.",
+      "type": "array",
+      "minItems": 2,
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "questions": {
+      "description": "Reading questions about the story. The right answer is listed first; the app shuffles the options.",
+      "type": "array",
+      "minItems": 2,
+      "items": {
+        "$ref": "#/$defs/question"
+      }
+    }
+  },
+  "$defs": {
+    "question": {
+      "type": "object",
+      "required": [
+        "id",
+        "type",
+        "skill",
+        "level",
+        "descriptors",
+        "difficulty",
+        "prompt",
+        "options",
+        "answer"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^story-[a-z0-9]+(-[a-z0-9]+)*$"
+        },
+        "type": {
+          "const": "multiple-choice"
+        },
+        "skill": {
+          "const": "reading"
+        },
+        "level": {
+          "enum": ["A1", "A2", "B1", "B2"]
+        },
+        "descriptors": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string"
+          }
+        },
+        "difficulty": {
+          "description": "Item difficulty on the engine's rating scale.",
+          "type": "integer",
+          "minimum": 400,
+          "maximum": 2000
+        },
+        "prompt": {
+          "type": "string",
+          "minLength": 1
+        },
+        "options": {
+          "type": "array",
+          "minItems": 2,
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "answer": {
+          "type": "integer",
+          "minimum": 0
+        }
+      }
+    }
+  }
+}

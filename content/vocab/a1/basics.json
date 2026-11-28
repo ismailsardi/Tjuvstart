@@ -29,7 +29,7 @@
       "id": "han",
       "nb": "han",
       "pos": "pronoun",
-      "forms": ["han"],
+      "forms": ["han", "ham"],
       "example": "Han heter Lars."
     },
     {
@@ -414,7 +414,7 @@
       "nb": "fredag",
       "pos": "noun",
       "gender": "en",
-      "forms": ["fredag"],
+      "forms": ["fredag", "fredagen", "fredager", "fredagene"],
       "example": "Vi spiser pizza på fredag."
     },
     {
@@ -454,7 +454,7 @@
       "nb": "spørsmål",
       "pos": "noun",
       "gender": "et",
-      "forms": ["spørsmål", "spørsmålet"],
+      "forms": ["spørsmål", "spørsmålet", "spørsmåla", "spørsmålene"],
       "example": "Har du spørsmål?"
     },
     {
@@ -476,7 +476,7 @@
       "id": "spise",
       "nb": "spise",
       "pos": "verb",
-      "forms": ["spise", "spiser", "spiste"],
+      "forms": ["spise", "spiser", "spiste", "spist"],
       "example": "Vi spiser lunsj sammen."
     },
     {
@@ -504,7 +504,7 @@
       "id": "ta",
       "nb": "ta",
       "pos": "verb",
-      "forms": ["ta", "tar", "tok"],
+      "forms": ["ta", "tar", "tok", "tatt"],
       "example": "Ta buss 31T i stedet."
     },
     {
@@ -908,7 +908,7 @@
       "id": "gammel",
       "nb": "gammel",
       "pos": "adjective",
-      "forms": ["gammel", "gammelt", "gamle"],
+      "forms": ["gammel", "gammelt", "gamle", "eldre", "eldst", "eldste"],
       "example": "Sykkelen er tre år gammel."
     },
     {

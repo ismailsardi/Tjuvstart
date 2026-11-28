@@ -1,0 +1,66 @@
+{
+  "$schema": "../../schema/story.schema.json",
+  "id": "story-feil-buss",
+  "level": "A1",
+  "title": "Feil buss",
+  "teaser": "Ali skal på jobb for første gang, men noe går galt.",
+  "review": "pending",
+  "paragraphs": [
+    "Ali skal på jobb. Det er hans første dag. Han står på bussholdeplassen klokka sju.",
+    "Bussen kommer. Ali går på og setter seg ved vinduet.",
+    "Etter ti minutter ser han ut. Han ser skog og store hus. Hvor er sentrum? Ali blir nervøs.",
+    "Han går fram til sjåføren.",
+    "«Unnskyld, går denne bussen til sentrum?»",
+    "«Nei, den går fra sentrum», sier sjåføren. «Du må ta bussen på den andre siden av gata.»",
+    "Ali går av og venter på en ny buss. Han ringer sjefen sin.",
+    "«Hei, det er Ali. Jeg tok feil buss. Jeg kommer tjue minutter for sent.»",
+    "«Det går fint», sier sjefen. «Det skjer med alle.»",
+    "Ali kommer på jobb klokka tjue over åtte. Kollegaene smiler og sier hei. Det blir en god første dag."
+  ],
+  "questions": [
+    {
+      "id": "story-feil-buss-01",
+      "type": "multiple-choice",
+      "skill": "reading",
+      "level": "A1",
+      "descriptors": ["A1-R-02"],
+      "difficulty": 700,
+      "prompt": "Hvor skal Ali?",
+      "options": ["På jobb", "På skolen", "Til legen"],
+      "answer": 0
+    },
+    {
+      "id": "story-feil-buss-02",
+      "type": "multiple-choice",
+      "skill": "reading",
+      "level": "A1",
+      "descriptors": ["A1-R-02"],
+      "difficulty": 800,
+      "prompt": "Hva er problemet?",
+      "options": ["Bussen går feil vei", "Bussen er full", "Bussen kommer ikke"],
+      "answer": 0
+    },
+    {
+      "id": "story-feil-buss-03",
+      "type": "multiple-choice",
+      "skill": "reading",
+      "level": "A1",
+      "descriptors": ["A1-R-02"],
+      "difficulty": 800,
+      "prompt": "Hvem ringer Ali?",
+      "options": ["Sjefen sin", "Sjåføren", "En venn"],
+      "answer": 0
+    },
+    {
+      "id": "story-feil-buss-04",
+      "type": "multiple-choice",
+      "skill": "reading",
+      "level": "A1",
+      "descriptors": ["A1-R-02"],
+      "difficulty": 900,
+      "prompt": "Når kommer han på jobb?",
+      "options": ["Klokka tjue over åtte", "Klokka sju", "Klokka tjue på åtte"],
+      "answer": 0
+    }
+  ]
+}

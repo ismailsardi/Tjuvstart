@@ -1,0 +1,65 @@
+{
+  "$schema": "../../schema/story.schema.json",
+  "id": "story-ingen-melk",
+  "level": "A1",
+  "title": "Ingen melk",
+  "teaser": "Sara er ny i Oslo og vil ha kaffe.",
+  "review": "pending",
+  "paragraphs": [
+    "Det er mandag morgen. Sara er ny i Oslo. Hun bor i en liten leilighet på Tøyen.",
+    "Sara vil ha kaffe. Hun har kaffe, men hun har ikke melk. Hun liker ikke kaffe uten melk.",
+    "Hun tar på seg jakka og går ned til butikken. Butikken ligger rett ved siden av huset.",
+    "I butikken finner hun melk, brød og ost. Hun betaler med kort. Det koster 95 kroner.",
+    "På vei hjem møter hun en mann i trappa.",
+    "«Hei! Bor du her?» spør han.",
+    "«Ja, jeg er ny. Jeg heter Sara», svarer hun.",
+    "«Jeg heter Per. Velkommen!»",
+    "Nå sitter Sara ved vinduet med en kopp kaffe. Med melk. Hun smiler. Det er en god start i Oslo."
+  ],
+  "questions": [
+    {
+      "id": "story-ingen-melk-01",
+      "type": "multiple-choice",
+      "skill": "reading",
+      "level": "A1",
+      "descriptors": ["A1-R-02"],
+      "difficulty": 700,
+      "prompt": "Hvorfor går Sara til butikken?",
+      "options": ["Hun har ikke melk", "Hun vil kjøpe en jakke", "Hun skal på jobb"],
+      "answer": 0
+    },
+    {
+      "id": "story-ingen-melk-02",
+      "type": "multiple-choice",
+      "skill": "reading",
+      "level": "A1",
+      "descriptors": ["A1-R-02"],
+      "difficulty": 750,
+      "prompt": "Hva kjøper hun?",
+      "options": ["Melk, brød og ost", "Kaffe og melk", "Bare melk"],
+      "answer": 0
+    },
+    {
+      "id": "story-ingen-melk-03",
+      "type": "multiple-choice",
+      "skill": "reading",
+      "level": "A1",
+      "descriptors": ["A1-R-01"],
+      "difficulty": 800,
+      "prompt": "Hvor mye koster det?",
+      "options": ["95 kroner", "59 kroner", "905 kroner"],
+      "answer": 0
+    },
+    {
+      "id": "story-ingen-melk-04",
+      "type": "multiple-choice",
+      "skill": "reading",
+      "level": "A1",
+      "descriptors": ["A1-R-02"],
+      "difficulty": 800,
+      "prompt": "Hvor møter hun Per?",
+      "options": ["I trappa", "I butikken", "På jobben"],
+      "answer": 0
+    }
+  ]
+}

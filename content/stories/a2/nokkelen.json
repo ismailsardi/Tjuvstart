@@ -1,0 +1,76 @@
+{
+  "$schema": "../../schema/story.schema.json",
+  "id": "story-nokkelen",
+  "level": "A2",
+  "title": "Nøkkelen",
+  "teaser": "Tomasz kommer hjem en fredag kveld og finner ikke nøkkelen.",
+  "review": "pending",
+  "paragraphs": [
+    "Det var fredag kveld, og Tomasz var på vei hjem fra jobben. Han var sliten og gledet seg til å lage middag og se en film. Han gikk opp trappa til leiligheten i tredje etasje og stakk hånda i lomma. Ingen nøkkel.",
+    "Han lette i sekken, i jakka og i lomma igjen. Nøkkelen var borte. Da husket han det: Nøkkelen lå på bordet på jobben, ved siden av datamaskinen.",
+    "Kontoret var stengt nå, og det var langt dit. Tomasz ringte utleieren sin, men hun svarte ikke. Han sendte en melding: «Hei, jeg har låst meg ute. Har du en ekstra nøkkel?»",
+    "Så satte han seg i trappa. Etter en stund åpnet naboen døra si. Det var en eldre dame som het Kari.",
+    "«Er alt i orden?» spurte hun. Tomasz forklarte hva som hadde skjedd.",
+    "«Kom inn og vent hos meg», sa Kari. «Jeg har nettopp laget fiskesuppe.» Tomasz var litt flau, men han var også veldig sulten.",
+    "De spiste suppe og snakket om alt mulig. Kari hadde bodd i huset i førti år. Hun fortalte om de gamle naboene og om hvordan Tøyen hadde forandret seg.",
+    "Klokka ti ringte utleieren. En halvtime senere kom hun med en ekstra nøkkel. Tomasz takket Kari for maten.",
+    "«Neste gang lager jeg middag til deg», sa han. Og det gjorde han, uka etter."
+  ],
+  "questions": [
+    {
+      "id": "story-nokkelen-01",
+      "type": "multiple-choice",
+      "skill": "reading",
+      "level": "A2",
+      "descriptors": ["A2-R-01"],
+      "difficulty": 950,
+      "prompt": "Hvor var nøkkelen?",
+      "options": ["På bordet på jobben", "I sekken", "Hos naboen"],
+      "answer": 0
+    },
+    {
+      "id": "story-nokkelen-02",
+      "type": "multiple-choice",
+      "skill": "reading",
+      "level": "A2",
+      "descriptors": ["A2-R-01"],
+      "difficulty": 1000,
+      "prompt": "Hvem ringte Tomasz først?",
+      "options": ["Utleieren", "Kari", "Sjefen"],
+      "answer": 0
+    },
+    {
+      "id": "story-nokkelen-03",
+      "type": "multiple-choice",
+      "skill": "reading",
+      "level": "A2",
+      "descriptors": ["A2-R-03"],
+      "difficulty": 1000,
+      "prompt": "Hva skrev Tomasz i meldingen?",
+      "options": ["At han hadde låst seg ute", "At han var syk", "At han ville flytte"],
+      "answer": 0
+    },
+    {
+      "id": "story-nokkelen-04",
+      "type": "multiple-choice",
+      "skill": "reading",
+      "level": "A2",
+      "descriptors": ["A2-R-01"],
+      "difficulty": 1000,
+      "prompt": "Hva gjorde Kari?",
+      "options": ["Hun inviterte ham inn på suppe", "Hun åpnet døra hans", "Hun ringte utleieren"],
+      "answer": 0
+    },
+    {
+      "id": "story-nokkelen-05",
+      "type": "multiple-choice",
+      "skill": "reading",
+      "level": "A2",
+      "descriptors": ["A2-R-01"],
+      "difficulty": 1050,
+      "prompt": "Hva skjedde uka etter?",
+      "options": ["Tomasz laget middag til Kari", "Tomasz flyttet", "Kari fikk en ny nøkkel"],
+      "answer": 0
+    }
+  ]
+}
