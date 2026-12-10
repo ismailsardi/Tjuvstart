@@ -233,6 +233,7 @@ export const es: Record<StringKey, string> = {
   syncTitle: 'Sincronizar entre dispositivos',
   syncIntro:
     'Opcional. Inicia sesión para tener tu progreso en el móvil y en el ordenador, y para recuperarlo si borras los datos del navegador. Sin cuenta, todo se queda en este dispositivo.',
+  syncPrivacy: 'Cómo se tratan tus datos',
   syncLast: 'Última sincronización: {time}.',
   syncPending: 'Sesión iniciada. Sincronizando tu progreso…',
   syncNow: 'Sincronizar ahora',

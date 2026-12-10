@@ -7,6 +7,8 @@ import { GOOGLE_CLIENT_ID, syncClient, syncNow } from '../sync/background';
 import { isNativeApp } from '../native/platform';
 import { renderGoogleButton } from '../sync/google';
 
+const PRIVACY_URL = 'https://github.com/ismailsardi/Tjuvstart/blob/main/PRIVACY.md';
+
 interface SyncPanelProps {
   api?: SyncApiClient;
   googleClientId?: string;
@@ -156,6 +158,11 @@ export function SyncPanel({
           {error}
         </p>
       )}
+      <p className="small">
+        <a href={PRIVACY_URL} target="_blank" rel="noreferrer">
+          {t('syncPrivacy')}
+        </a>
+      </p>
     </section>
   );
 }
