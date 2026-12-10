@@ -139,6 +139,7 @@ Checklist for a host:
 - Point the host's liveness probe at `/health` and its readiness probe at `/health/ready`. Liveness never touches the database, so a database that is waking up does not restart the API.
 - The image sets `ASPNETCORE_FORWARDEDHEADERS_ENABLED=true` because these platforms terminate TLS in front of the container. This is what lets the rate limiter see client addresses. Do not expose the container directly to the internet without such a proxy.
 - `Database__MigrateOnStartup=true` is fine for a single instance. With several instances, run the migrations once per release instead: `dotnet ef migrations bundle` builds a self-contained migrator.
+- Set a budget alert on the subscription. Request limits per address and per account, a 4 MB body limit and a 25 MB storage limit per account (`Sync__MaxBytesPerAccount`) are built in; [docs/security.md](../../docs/security.md) lists them with the cost ceilings.
 - Add the API's URL to the web app's Content Security Policy (`connect-src`) when the web client starts calling it.
 
 ### Azure Container Apps

@@ -1,4 +1,3 @@
-using System.Threading.RateLimiting;
 using Microsoft.AspNetCore.Authentication.JwtBearer;
 using Microsoft.Extensions.DependencyInjection.Extensions;
 using Microsoft.Extensions.Options;
@@ -8,7 +7,7 @@ namespace Tjuvstart.SyncApi.Auth;
 
 public static class AuthSetup
 {
-    /// <summary>Rate limit policy for the sign-in and refresh endpoints.</summary>
+    /// <summary>Rate limit policy for the sign-in and refresh endpoints (see <c>RateLimits</c>).</summary>
     public const string AuthRateLimit = "auth";
 
     public static IServiceCollection AddSyncAuth(this IServiceCollection services, IConfiguration configuration)
@@ -41,16 +40,6 @@ public static class AuthSetup
                 };
             });
         services.AddAuthorization();
-
-        // Sign-in and refresh are the only anonymous endpoints that do real work, so they get a
-        // per-client limit. Behind a proxy this relies on forwarded headers for the client address.
-        services.AddRateLimiter(limiter =>
-        {
-            limiter.RejectionStatusCode = StatusCodes.Status429TooManyRequests;
-            limiter.AddPolicy(AuthRateLimit, http => RateLimitPartition.GetFixedWindowLimiter(
-                http.Connection.RemoteIpAddress?.ToString() ?? "unknown",
-                _ => new FixedWindowRateLimiterOptions { PermitLimit = 20, Window = TimeSpan.FromMinutes(1) }));
-        });
 
         return services;
     }

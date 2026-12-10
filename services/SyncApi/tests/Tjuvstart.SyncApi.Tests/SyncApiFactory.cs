@@ -21,6 +21,9 @@ public class SyncApiFactory(PostgresFixture postgres) : WebApplicationFactory<Pr
 
     public TestIdentityProvider Identity { get; } = new();
 
+    /// <summary>Extra configuration for one test. Set before the first request.</summary>
+    public Dictionary<string, string> Settings { get; } = [];
+
     protected override void ConfigureWebHost(IWebHostBuilder builder)
     {
         builder.UseEnvironment("Testing");
@@ -33,6 +36,10 @@ public class SyncApiFactory(PostgresFixture postgres) : WebApplicationFactory<Pr
         builder.UseSetting("Auth:Providers:google:ClientIds:0", TestIdentityProvider.ClientId);
         builder.UseSetting("Auth:Providers:apple:Authority", TestIdentityProvider.AppleIssuer);
         builder.UseSetting("Auth:Providers:apple:ClientIds:0", TestIdentityProvider.ClientId);
+        foreach (var (key, value) in Settings)
+        {
+            builder.UseSetting(key, value);
+        }
 
         Identity.Clock = Clock;
         builder.ConfigureServices(services =>
