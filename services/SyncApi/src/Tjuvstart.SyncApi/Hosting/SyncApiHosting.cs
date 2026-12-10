@@ -1,5 +1,6 @@
 using Microsoft.AspNetCore.Cors.Infrastructure;
 using Microsoft.AspNetCore.Diagnostics.HealthChecks;
+using Microsoft.AspNetCore.Server.Kestrel.Core;
 using Microsoft.Extensions.Options;
 using Tjuvstart.SyncApi.Auth;
 using Tjuvstart.SyncApi.Data;
@@ -12,6 +13,9 @@ public static class SyncApiHosting
 {
     public const string WebClientCorsPolicy = "WebClient";
     private const string ReadyTag = "ready";
+
+    /// <summary>Largest request body the API reads.</summary>
+    public const long MaxRequestBodyBytes = 4 * 1024 * 1024;
 
     public static IServiceCollection AddSyncApi(this IServiceCollection services, IConfiguration configuration)
     {
@@ -34,7 +38,17 @@ public static class SyncApiHosting
         services.AddProblemDetails();
         services.AddValidation();
         services.AddSyncAuth(configuration);
+        services.AddSyncRateLimits();
+        services.AddOptions<SyncOptions>()
+            .Bind(configuration.GetSection(SyncOptions.SectionName))
+            .ValidateDataAnnotations()
+            .ValidateOnStart();
         services.AddScoped<SyncService>();
+
+        // Kestrel accepts 30 MB bodies by default. The largest real request is a push of 500
+        // small records, far under this.
+        services.Configure<KestrelServerOptions>(kestrel =>
+            kestrel.Limits.MaxRequestBodySize = MaxRequestBodyBytes);
         services.AddSyncDatabase(configuration);
         services.AddHealthChecks()
             .AddDbContextCheck<SyncDbContext>("database", tags: [ReadyTag]);
@@ -51,6 +65,11 @@ public static class SyncApiHosting
         // problem details, so the web client only has one error format to handle.
         app.UseExceptionHandler();
         app.UseStatusCodePages();
+        app.UseSecurityHeaders();
+        if (!app.Environment.IsDevelopment())
+        {
+            app.UseHsts();
+        }
 
         app.UseCors(WebClientCorsPolicy);
         app.UseAuthentication();

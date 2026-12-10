@@ -230,6 +230,7 @@ const en = {
   syncTitle: 'Sync between devices',
   syncIntro:
     'Optional. Sign in to keep your progress on your phone and computer, and to get it back if you clear the browser. Without an account, everything stays on this device.',
+  syncPrivacy: 'How your data is handled',
   syncLast: 'Last synced {time}.',
   syncPending: 'Signed in. Syncing your progress…',
   syncNow: 'Sync now',
@@ -639,6 +640,7 @@ const fr: Record<StringKey, string> = {
   syncTitle: 'Synchroniser entre appareils',
   syncIntro:
     'Facultatif. Connectez-vous pour retrouver votre progression sur votre téléphone et votre ordinateur, ou après avoir vidé le navigateur. Sans compte, tout reste sur cet appareil.',
+  syncPrivacy: 'Comment vos données sont traitées',
   syncLast: 'Dernière synchronisation : {time}.',
   syncPending: 'Connecté. Synchronisation de votre progression…',
   syncNow: 'Synchroniser',

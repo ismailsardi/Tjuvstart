@@ -235,6 +235,7 @@ export const de: Record<StringKey, string> = {
   syncTitle: 'Zwischen Geräten synchronisieren',
   syncIntro:
     'Optional. Melde dich an, damit dein Fortschritt auf Handy und Computer da ist und du ihn zurückbekommst, wenn du den Browser leerst. Ohne Konto bleibt alles auf diesem Gerät.',
+  syncPrivacy: 'Wie deine Daten verarbeitet werden',
   syncLast: 'Zuletzt synchronisiert: {time}.',
   syncPending: 'Angemeldet. Dein Fortschritt wird synchronisiert…',
   syncNow: 'Jetzt synchronisieren',

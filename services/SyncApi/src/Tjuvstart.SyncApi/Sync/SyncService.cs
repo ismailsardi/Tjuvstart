@@ -1,16 +1,17 @@
+using System.Text;
 using System.Text.Json;
 using Microsoft.EntityFrameworkCore;
+using Microsoft.Extensions.Options;
 using Tjuvstart.SyncApi.Data;
 
 namespace Tjuvstart.SyncApi.Sync;
 
 /// <summary>Applies pushed changes and serves pulls, following the merge rules in ADR 0011.</summary>
-public sealed class SyncService(SyncDbContext db)
+public sealed class SyncService(SyncDbContext db, IOptions<SyncOptions> options)
 {
     public const int MaxPullLimit = 500;
 
-    /// <returns>The result, or <c>null</c> when the account no longer exists.</returns>
-    public async Task<PushResponse?> PushAsync(Guid accountId, IReadOnlyList<SyncChange> changes, CancellationToken cancellationToken)
+    public async Task<PushOutcome> PushAsync(Guid accountId, IReadOnlyList<SyncChange> changes, CancellationToken cancellationToken)
     {
         ArgumentNullException.ThrowIfNull(changes);
         await using var transaction = await db.Database.BeginTransactionAsync(cancellationToken);
@@ -22,7 +23,18 @@ public sealed class SyncService(SyncDbContext db)
             .SingleOrDefaultAsync(cancellationToken);
         if (locked is not { } sequence)
         {
-            return null;
+            return new PushOutcome.AccountMissing();
+        }
+
+        // Counted under the account lock, so parallel pushes cannot each squeeze under the limit.
+        var limit = options.Value.MaxBytesPerAccount;
+        var stored = await db.Database
+            .SqlQuery<long>($"SELECT COALESCE(SUM(octet_length(data::text)), 0)::bigint AS \"Value\" FROM sync_records WHERE account_id = {accountId}")
+            .SingleAsync(cancellationToken);
+        var incoming = changes.Sum(c => c.Deleted ? 0L : Encoding.UTF8.GetByteCount(c.Data!.Value.GetRawText()));
+        if (incoming > 0 && stored + incoming > limit)
+        {
+            return new PushOutcome.OverQuota(limit);
         }
 
         var accepted = 0;
@@ -65,7 +77,7 @@ public sealed class SyncService(SyncDbContext db)
             .ExecuteUpdateAsync(set => set.SetProperty(a => a.SyncSequence, sequence), cancellationToken);
         await transaction.CommitAsync(cancellationToken);
 
-        return new PushResponse(accepted, changes.Count - accepted, sequence);
+        return new PushOutcome.Stored(new PushResponse(accepted, changes.Count - accepted, sequence));
     }
 
     public async Task<PullResponse> PullAsync(Guid accountId, long after, int limit, CancellationToken cancellationToken)

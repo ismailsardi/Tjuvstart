@@ -83,6 +83,7 @@ Audio is optional for local development: without it, the app uses the browser's 
 - [Architecture decision records](docs/adr/)
 - [Accessibility](docs/accessibility.md)
 - [Native apps (iOS)](docs/native.md)
+- [Security](docs/security.md) and [privacy](PRIVACY.md)
 - [Contributing](CONTRIBUTING.md)
 
 ## License

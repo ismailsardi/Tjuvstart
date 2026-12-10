@@ -66,6 +66,22 @@ public sealed record PushRequest
 /// <param name="Cursor">The account's latest sequence number after this push.</param>
 public sealed record PushResponse(int Accepted, int Ignored, long Cursor);
 
+/// <summary>What happened to a push.</summary>
+public abstract record PushOutcome
+{
+    private PushOutcome()
+    {
+    }
+
+    public sealed record Stored(PushResponse Response) : PushOutcome;
+
+    /// <summary>The account was deleted while the client still had a valid access token.</summary>
+    public sealed record AccountMissing : PushOutcome;
+
+    /// <summary>Nothing was stored: the account would go over <see cref="SyncOptions.MaxBytesPerAccount"/>.</summary>
+    public sealed record OverQuota(long LimitBytes) : PushOutcome;
+}
+
 /// <summary>A stored record as the client receives it on pull.</summary>
 public sealed record SyncedRecord(string Collection, string Key, long UpdatedAt, JsonElement? Data, bool Deleted, long Sequence);
 

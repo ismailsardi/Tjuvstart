@@ -44,6 +44,14 @@ describe('SyncPanel', () => {
     expect(container.innerHTML).toBe('');
   });
 
+  it('links to the privacy notice before sign-in', async () => {
+    setup();
+
+    const link = await screen.findByRole('link', { name: 'How your data is handled' });
+
+    expect(link.getAttribute('href')).toMatch(/PRIVACY\.md$/);
+  });
+
   it('signs in with Google and uploads local progress', async () => {
     const { server } = setup();
     await addCards(['jobb'], 1000, db);

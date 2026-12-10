@@ -3,6 +3,7 @@ using System.Text.Json;
 using Microsoft.AspNetCore.Http.HttpResults;
 using Microsoft.EntityFrameworkCore;
 using Tjuvstart.SyncApi.Data;
+using Tjuvstart.SyncApi.Hosting;
 using Tjuvstart.SyncApi.Sync;
 
 namespace Tjuvstart.SyncApi.Endpoints;
@@ -30,18 +31,21 @@ public static class AccountEndpoints
     {
         group.MapGet("/account", GetAccountAsync)
             .RequireAuthorization()
+            .RequireRateLimiting(RateLimits.Account)
             .WithTags("Account")
             .WithName("GetAccount")
             .WithSummary("Returns the signed-in account and the logins linked to it.");
 
         group.MapGet("/account/export", ExportAsync)
             .RequireAuthorization()
+            .RequireRateLimiting(RateLimits.Account)
             .WithTags("Account")
             .WithName("ExportAccount")
             .WithSummary("Downloads everything stored for the account as one JSON document.");
 
         group.MapDelete("/account", DeleteAsync)
             .RequireAuthorization()
+            .RequireRateLimiting(RateLimits.Account)
             .WithTags("Account")
             .WithName("DeleteAccount")
             .WithSummary("Permanently deletes the account and all its data.");

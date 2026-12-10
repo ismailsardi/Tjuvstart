@@ -137,6 +137,11 @@ public sealed partial class SessionService(
     private async Task<Session> IssueAsync(
         Guid accountId, Guid familyId, bool isNewAccount, DateTimeOffset now, CancellationToken cancellationToken)
     {
+        // Expired tokens are useless, even for reuse detection, so each new one clears them away.
+        await db.RefreshTokens
+            .Where(t => t.AccountId == accountId && t.ExpiresAt <= now)
+            .ExecuteDeleteAsync(cancellationToken);
+
         var refreshToken = Base64Url.EncodeToString(RandomNumberGenerator.GetBytes(32));
         var expiresAt = now + options.Value.RefreshTokenLifetime;
         db.RefreshTokens.Add(new RefreshToken
